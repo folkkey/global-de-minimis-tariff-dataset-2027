@@ -1,0 +1,5966 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "dutymeter-hs-codes-compact",
+  "count": 340,
+  "sourceUrl": "https://dutymeter.com/hs-code-chapter-finder/",
+  "disclaimer": "2026–2028 Base MFN + Flat Fee + VAT/JCT Estimator — For informational planning only. Does not constitute legal or customs advice, nor does it replace official customs declarations, binding tariff rulings, or country-specific anti-dumping/countervailing/reciprocal tariff assessments.",
+  "categories": {
+    "apparel_knit": {
+      "label": "Knit Apparel (Ch. 61)",
+      "mfn": {
+        "US": 0.165,
+        "EU": 0.12,
+        "JP": 0.109,
+        "GB": 0.12,
+        "CA": 0.18,
+        "AU": 0.05
+      },
+      "jpExcluded": 1
+    },
+    "apparel_woven": {
+      "label": "Woven Apparel (Ch. 62)",
+      "mfn": {
+        "US": 0.165,
+        "EU": 0.12,
+        "JP": 0.091,
+        "GB": 0.12,
+        "CA": 0.17,
+        "AU": 0.05
+      }
+    },
+    "leather_bags": {
+      "label": "Leather Bags & Goods (Ch. 42)",
+      "mfn": {
+        "US": 0.09,
+        "EU": 0.03,
+        "JP": 0.14,
+        "GB": 0.02,
+        "CA": 0.1,
+        "AU": 0.05
+      },
+      "jpExcluded": 1
+    },
+    "leather_footwear": {
+      "label": "Leather Footwear (Ch. 64)",
+      "mfn": {
+        "US": 0.085,
+        "EU": 0.08,
+        "JP": 0.3,
+        "GB": 0.08,
+        "CA": 0.18,
+        "AU": 0.05
+      },
+      "jpExcluded": 1
+    },
+    "sneakers_textile": {
+      "label": "Sneakers & Athletic (Ch. 64)",
+      "mfn": {
+        "US": 0.2,
+        "EU": 0.169,
+        "JP": 0.08,
+        "GB": 0.16,
+        "CA": 0.18,
+        "AU": 0.05
+      },
+      "jpExcluded": 1
+    },
+    "consumer_electronics": {
+      "label": "Electronics & Tech (Ch. 85/84)",
+      "mfn": {
+        "US": 0,
+        "EU": 0,
+        "JP": 0,
+        "GB": 0,
+        "CA": 0,
+        "AU": 0
+      }
+    },
+    "cosmetics_skincare": {
+      "label": "Beauty & Skincare (Ch. 33)",
+      "mfn": {
+        "US": 0,
+        "EU": 0,
+        "JP": 0,
+        "GB": 0,
+        "CA": 0.065,
+        "AU": 0.05
+      }
+    },
+    "home_kitchen": {
+      "label": "Home & Kitchen (Ch. 73/69/94)",
+      "mfn": {
+        "US": 0.034,
+        "EU": 0.032,
+        "JP": 0.039,
+        "GB": 0.02,
+        "CA": 0.065,
+        "AU": 0.05
+      }
+    },
+    "watches_jewelry": {
+      "label": "Watches & Jewelry (Ch. 71/91)",
+      "mfn": {
+        "US": 0.11,
+        "EU": 0.04,
+        "JP": 0.037,
+        "GB": 0.04,
+        "CA": 0.085,
+        "AU": 0.05
+      }
+    },
+    "toys_games": {
+      "label": "Toys & Games (Ch. 95)",
+      "mfn": {
+        "US": 0,
+        "EU": 0.047,
+        "JP": 0.039,
+        "GB": 0.04,
+        "CA": 0,
+        "AU": 0.05
+      }
+    },
+    "sporting_goods": {
+      "label": "Sports & Fitness (Ch. 95)",
+      "mfn": {
+        "US": 0.046,
+        "EU": 0.027,
+        "JP": 0.032,
+        "GB": 0.02,
+        "CA": 0.07,
+        "AU": 0.05
+      }
+    },
+    "supplements_food": {
+      "label": "Supplements & Food (Ch. 21)",
+      "mfn": {
+        "US": 0.064,
+        "EU": 0.128,
+        "JP": 0.12,
+        "GB": 0.12,
+        "CA": 0.095,
+        "AU": 0.04
+      }
+    },
+    "auto_parts": {
+      "label": "Auto Parts (Ch. 87)",
+      "mfn": {
+        "US": 0.025,
+        "EU": 0.045,
+        "JP": 0,
+        "GB": 0.04,
+        "CA": 0.06,
+        "AU": 0.05
+      }
+    },
+    "books_printed": {
+      "label": "Printed Books (Ch. 49)",
+      "mfn": {
+        "US": 0,
+        "EU": 0,
+        "JP": 0,
+        "GB": 0,
+        "CA": 0,
+        "AU": 0
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "cotton-hoodie",
+      "p": "Cotton Hoodie",
+      "hs": "6110.20",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "hoodie",
+        "pullover hoodie",
+        "sweatshirt hoodie",
+        "fleece hoodie"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "knitted-sweater",
+      "p": "Knitted Sweater",
+      "hs": "6110.11",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "sweater",
+        "wool sweater",
+        "knit jumper",
+        "pullover sweater"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "crewneck-t-shirt",
+      "p": "Cotton Crewneck T-Shirt",
+      "hs": "6109.10",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "t-shirt",
+        "tshirt",
+        "cotton tee",
+        "graphic tee"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "athletic-leggings",
+      "p": "Athletic Yoga Leggings",
+      "hs": "6104.63",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "leggings",
+        "yoga pants",
+        "compression tights",
+        "activewear pants"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "merino-wool-pullover",
+      "p": "Merino Wool Pullover",
+      "hs": "6110.11",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "merino sweater",
+        "wool pullover",
+        "fine knit sweater"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "zip-up-fleece-hoodie",
+      "p": "Zip-Up Fleece Hoodie",
+      "hs": "6110.30",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "zip hoodie",
+        "full zip sweatshirt",
+        "fleece zip jacket"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "knitted-polo-shirt",
+      "p": "Knitted Polo Shirt",
+      "hs": "6105.10",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "polo shirt",
+        "pique polo",
+        "cotton polo",
+        "golf polo"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "ribbed-cardigan",
+      "p": "Ribbed Knit Cardigan",
+      "hs": "6110.20",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "cardigan",
+        "button cardigan",
+        "knit sweater jacket"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "thermal-base-layer",
+      "p": "Thermal Base Layer Top",
+      "hs": "6109.90",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "thermal shirt",
+        "long underwear top",
+        "merino base layer"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "sports-bra",
+      "p": "Seamless Sports Bra",
+      "hs": "6112.41",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "sports bra",
+        "workout bra",
+        "yoga top",
+        "activewear bra"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "crew-cotton-socks",
+      "p": "Crew Cotton Socks",
+      "hs": "6115.95",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "socks",
+        "athletic socks",
+        "ankle socks",
+        "dress socks"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "knit-beanie-hat",
+      "p": "Ribbed Knit Beanie Hat",
+      "hs": "6505.00",
+      "ch": "Ch. 65",
+      "cat": "apparel_knit",
+      "s": [
+        "beanie",
+        "knit hat",
+        "winter beanie",
+        "wool beanie"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "cashmere-turtleneck",
+      "p": "Cashmere Turtleneck Sweater",
+      "hs": "6110.12",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "cashmere sweater",
+        "turtleneck",
+        "rollneck knit"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "cropped-sweatshirt",
+      "p": "Cropped Fleece Sweatshirt",
+      "hs": "6110.20",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "sweatshirt",
+        "crewneck sweatshirt",
+        "cropped pullover"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "yoga-tank-top",
+      "p": "Racerback Yoga Tank Top",
+      "hs": "6109.90",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "tank top",
+        "singlet",
+        "sleeveless activewear",
+        "gym tank"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "knitted-midi-dress",
+      "p": "Knitted Ribbed Midi Dress",
+      "hs": "6104.43",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "sweater dress",
+        "knit dress",
+        "bodycon knit dress"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "compression-shorts",
+      "p": "Athletic Compression Shorts",
+      "hs": "6104.63",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "biker shorts",
+        "gym shorts",
+        "running tights",
+        "spandex shorts"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "baby-cotton-onesie",
+      "p": "Baby Cotton Bodysuit Onesie",
+      "hs": "6111.20",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "baby onesie",
+        "infant romper",
+        "baby bodysuit",
+        "newborn knit"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "knit-winter-scarf",
+      "p": "Knitted Wool Winter Scarf",
+      "hs": "6117.10",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "knit scarf",
+        "wool scarf",
+        "neck warmer",
+        "muffler"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "oversized-graphic-tee",
+      "p": "Oversized Heavyweight Graphic Tee",
+      "hs": "6109.10",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "oversized t-shirt",
+        "streetwear tee",
+        "printed tshirt"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "henley-long-sleeve",
+      "p": "Waffle Knit Henley Shirt",
+      "hs": "6105.10",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "henley shirt",
+        "long sleeve knit",
+        "waffle tee"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "knit-jogger-pants",
+      "p": "Fleece Knit Jogger Pants",
+      "hs": "6103.42",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "joggers",
+        "sweatpants",
+        "track pants",
+        "fleece pants"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "wool-knit-gloves",
+      "p": "Touchscreen Knit Wool Gloves",
+      "hs": "6116.91",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "knit gloves",
+        "winter gloves",
+        "wool mittens"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "one-piece-swimsuit",
+      "p": "Knitted One-Piece Swimsuit",
+      "hs": "6112.41",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "swimsuit",
+        "bikini",
+        "swimwear",
+        "bathing suit"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "seamless-shapewear",
+      "p": "Seamless Compression Shapewear",
+      "hs": "6108.92",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "shapewear",
+        "bodysuit shaper",
+        "waist trainer knit"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "knit-golf-vest",
+      "p": "Knitted Sleeveless Sweater Vest",
+      "hs": "6110.20",
+      "ch": "Ch. 61",
+      "cat": "apparel_knit",
+      "s": [
+        "sweater vest",
+        "knit vest",
+        "argyle vest"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "silk-dress",
+      "p": "Silk Dress",
+      "hs": "6204.49",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "silk slip dress",
+        "evening dress",
+        "satin dress",
+        "woven dress"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "denim-jeans",
+      "p": "Selvedge Denim Jeans",
+      "hs": "6203.42",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "jeans",
+        "denim pants",
+        "blue jeans",
+        "straight leg jeans"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "linen-button-down",
+      "p": "Linen Button-Down Shirt",
+      "hs": "6205.90",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "linen shirt",
+        "button up shirt",
+        "woven shirt",
+        "summer shirt"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "tailored-wool-blazer",
+      "p": "Tailored Wool Blazer",
+      "hs": "6203.31",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "blazer",
+        "suit jacket",
+        "sport coat",
+        "formal jacket"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "trench-coat",
+      "p": "Water-Repellent Trench Coat",
+      "hs": "6202.20",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "trench coat",
+        "raincoat",
+        "mac coat",
+        "long overcoat"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "down-puffer-jacket",
+      "p": "Insulated Down Puffer Jacket",
+      "hs": "6201.40",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "puffer jacket",
+        "down jacket",
+        "winter parka",
+        "quilted coat"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "cotton-chino-pants",
+      "p": "Stretch Cotton Chino Pants",
+      "hs": "6203.42",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "chinos",
+        "khaki pants",
+        "trousers",
+        "dress pants"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "cargo-utility-shorts",
+      "p": "Woven Cargo Utility Shorts",
+      "hs": "6203.42",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "cargo shorts",
+        "chino shorts",
+        "mens woven shorts"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "satin-blouse",
+      "p": "Woven Satin Blouse",
+      "hs": "6206.40",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "blouse",
+        "silk blouse",
+        "office shirt",
+        "womens dress shirt"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "pleated-midi-skirt",
+      "p": "Pleated Woven Midi Skirt",
+      "hs": "6204.53",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "skirt",
+        "midi skirt",
+        "pleated skirt",
+        "a-line skirt"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "nylon-windbreaker",
+      "p": "Lightweight Nylon Windbreaker",
+      "hs": "6201.40",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "windbreaker",
+        "shell jacket",
+        "running jacket",
+        "anorak"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "oxford-dress-shirt",
+      "p": "Cotton Oxford Dress Shirt",
+      "hs": "6205.20",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "dress shirt",
+        "oxford shirt",
+        "formal shirt",
+        "collared shirt"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "flannel-plaid-shirt",
+      "p": "Brushed Cotton Flannel Shirt",
+      "hs": "6205.20",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "flannel shirt",
+        "plaid shirt",
+        "lumberjack shirt",
+        "overshirt"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "bomber-flight-jacket",
+      "p": "Nylon Bomber Flight Jacket",
+      "hs": "6201.40",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "bomber jacket",
+        "flight jacket",
+        "ma-1 jacket"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "linen-wide-trousers",
+      "p": "Wide-Leg Linen Trousers",
+      "hs": "6204.69",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "linen pants",
+        "wide leg pants",
+        "palazzo trousers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "denim-trucker-jacket",
+      "p": "Cotton Denim Trucker Jacket",
+      "hs": "6201.30",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "denim jacket",
+        "jean jacket",
+        "trucker jacket"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "waterproof-rain-parka",
+      "p": "Waterproof Shell Rain Parka",
+      "hs": "6201.40",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "rain jacket",
+        "hardshell parka",
+        "goretex coat",
+        "waterproof coat"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "cocktail-gown",
+      "p": "Chiffon Cocktail Evening Gown",
+      "hs": "6204.43",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "evening gown",
+        "bridesmaid dress",
+        "formal dress",
+        "prom dress"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "corduroy-overshirt",
+      "p": "Heavyweight Corduroy Overshirt",
+      "hs": "6205.20",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "corduroy shirt",
+        "shacket",
+        "shirt jacket"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "silk-pajama-set",
+      "p": "Mulberry Silk Pajama Set",
+      "hs": "6208.29",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "silk pajamas",
+        "sleepwear set",
+        "loungewear pajamas",
+        "pjs"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "wool-overcoat",
+      "p": "Double-Breasted Wool Overcoat",
+      "hs": "6201.20",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "overcoat",
+        "peacoat",
+        "wool coat",
+        "winter topcoat"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "poplin-shirt-dress",
+      "p": "Cotton Poplin Shirt Dress",
+      "hs": "6204.42",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "shirt dress",
+        "summer cotton dress",
+        "sundress"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "tailored-suit-vest",
+      "p": "Woven Tailored Waistcoat Vest",
+      "hs": "6211.33",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "suit vest",
+        "waistcoat",
+        "formal vest"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "woven-swim-trunks",
+      "p": "Quick-Dry Woven Swim Trunks",
+      "hs": "6211.11",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "board shorts",
+        "swim trunks",
+        "mens swimwear"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "cotton-boxer-shorts",
+      "p": "Woven Cotton Boxer Shorts",
+      "hs": "6207.11",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "boxers",
+        "mens underwear",
+        "woven boxers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "utility-jumpsuit",
+      "p": "Cotton Twill Utility Jumpsuit",
+      "hs": "6211.42",
+      "ch": "Ch. 62",
+      "cat": "apparel_woven",
+      "s": [
+        "jumpsuit",
+        "boiler suit",
+        "coveralls",
+        "romper"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "leather-belt",
+      "p": "Full-Grain Leather Belt",
+      "hs": "4203.30",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "leather belt",
+        "dress belt",
+        "mens belt",
+        "waist belt"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "leather-tote-bag",
+      "p": "Full-Grain Leather Tote Bag",
+      "hs": "4202.21",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "leather tote",
+        "tote bag",
+        "leather handbag",
+        "work tote"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "crossbody-leather-bag",
+      "p": "Crossbody Leather Shoulder Bag",
+      "hs": "4202.21",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "crossbody bag",
+        "shoulder bag",
+        "leather purse",
+        "messenger purse"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "bifold-leather-wallet",
+      "p": "RFID Bifold Leather Wallet",
+      "hs": "4202.31",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "leather wallet",
+        "bifold wallet",
+        "mens wallet",
+        "billfold"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "leather-travel-backpack",
+      "p": "Leather Laptop Travel Backpack",
+      "hs": "4202.91",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "leather backpack",
+        "laptop backpack",
+        "commuter bag",
+        "rucksack"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "leather-messenger-bag",
+      "p": "Leather Briefcase Messenger Bag",
+      "hs": "4202.11",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "messenger bag",
+        "satchel",
+        "briefcase",
+        "office leather bag"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-card-holder",
+      "p": "Slim Leather Card Holder",
+      "hs": "4202.31",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "card holder",
+        "cardholder",
+        "minimalist wallet",
+        "card sleeve"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "hardshell-carryon-suitcase",
+      "p": "Hard-Shell Carry-On Suitcase",
+      "hs": "4202.12",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "suitcase",
+        "carry on luggage",
+        "spinner suitcase",
+        "travel luggage"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "leather-clutch-purse",
+      "p": "Evening Leather Clutch Purse",
+      "hs": "4202.21",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "clutch bag",
+        "evening purse",
+        "wristlet",
+        "pouch bag"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-laptop-sleeve",
+      "p": "Padded Leather Laptop Sleeve",
+      "hs": "4202.91",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "laptop sleeve",
+        "macbook case",
+        "leather portfolio"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-duffel-weekender",
+      "p": "Leather Duffel Weekender Bag",
+      "hs": "4202.91",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "duffel bag",
+        "weekender bag",
+        "overnight bag",
+        "leather travel bag"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-passport-holder",
+      "p": "Leather Passport Holder Cover",
+      "hs": "4202.31",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "passport holder",
+        "passport wallet",
+        "travel document case"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-cosmetic-pouch",
+      "p": "Zippered Leather Cosmetic Pouch",
+      "hs": "4202.31",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "makeup bag",
+        "toiletry bag",
+        "dopp kit",
+        "vanity pouch"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-briefcase",
+      "p": "Executive Leather Attaché Briefcase",
+      "hs": "4202.11",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "attache case",
+        "leather briefcase",
+        "business bag"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-key-organizer",
+      "p": "Pocket Leather Key Organizer",
+      "hs": "4202.31",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "key holder",
+        "key wallet",
+        "leather keychain case"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "crossbody-sling-bag",
+      "p": "Everyday Nylon & Leather Sling Bag",
+      "hs": "4202.92",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "sling bag",
+        "chest bag",
+        "belt bag",
+        "crossbody pack"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "vegan-leather-handbag",
+      "p": "PU Vegan Leather Structured Handbag",
+      "hs": "4202.22",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "vegan handbag",
+        "faux leather bag",
+        "pu leather purse"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-camera-bag",
+      "p": "Padded Leather Camera Sling Bag",
+      "hs": "4202.91",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "camera bag",
+        "dslr case",
+        "photography bag"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "watch-roll-travel-case",
+      "p": "Leather Watch Roll Travel Case",
+      "hs": "4202.91",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "watch roll",
+        "watch case",
+        "jewelry travel box"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-fanny-pack",
+      "p": "Leather Belt Fanny Pack",
+      "hs": "4202.91",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "fanny pack",
+        "bum bag",
+        "waist pouch"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "garment-travel-bag",
+      "p": "Foldable Suit Garment Travel Bag",
+      "hs": "4202.92",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "garment bag",
+        "suit carrier",
+        "dress travel bag"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-coin-purse",
+      "p": "Zip Leather Coin Purse",
+      "hs": "4202.31",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "coin purse",
+        "change pouch",
+        "small wallet"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "structured-satchel-bag",
+      "p": "Top-Handle Leather Satchel Bag",
+      "hs": "4202.21",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "satchel bag",
+        "doctor bag",
+        "top handle purse"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-gym-bag",
+      "p": "Water-Resistant Leather Gym Bag",
+      "hs": "4202.91",
+      "ch": "Ch. 42",
+      "cat": "leather_bags",
+      "s": [
+        "gym bag",
+        "sports duffel",
+        "workout bag"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-dress-shoes",
+      "p": "Leather Dress Shoes",
+      "hs": "6403.99",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "leather shoes",
+        "dress shoes",
+        "formal shoes",
+        "mens leather shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "chelsea-leather-boots",
+      "p": "Chelsea Leather Boots",
+      "hs": "6403.91",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "chelsea boots",
+        "leather boots",
+        "ankle boots",
+        "pull on boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "leather-penny-loafers",
+      "p": "Leather Penny Loafers",
+      "hs": "6403.59",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "loafers",
+        "penny loafers",
+        "slip on leather shoes",
+        "tassel loafers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "leather-oxford-shoes",
+      "p": "Cap-Toe Leather Oxford Shoes",
+      "hs": "6403.59",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "oxford shoes",
+        "brogues",
+        "wingtip shoes",
+        "leather oxfords"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-ankle-boots",
+      "p": "Heeled Leather Ankle Booties",
+      "hs": "6403.91",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "booties",
+        "womens leather boots",
+        "zip ankle boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "suede-chukka-boots",
+      "p": "Suede Leather Chukka Boots",
+      "hs": "6403.91",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "chukka boots",
+        "desert boots",
+        "suede boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-heeled-sandals",
+      "p": "Strappy Leather Heeled Sandals",
+      "hs": "6403.59",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "leather sandals",
+        "block heels",
+        "dress sandals"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-derby-shoes",
+      "p": "Goodyear Welted Leather Derby Shoes",
+      "hs": "6403.59",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "derby shoes",
+        "blucher shoes",
+        "formal derby"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-combat-boots",
+      "p": "Lace-Up Leather Combat Boots",
+      "hs": "6403.91",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "combat boots",
+        "lug sole boots",
+        "lace up boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-moccasins",
+      "p": "Hand-Stitched Leather Moccasins",
+      "hs": "6403.99",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "moccasins",
+        "leather slippers",
+        "driving moccasins"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-ballet-flats",
+      "p": "Soft Nappa Leather Ballet Flats",
+      "hs": "6403.99",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "ballet flats",
+        "womens flat shoes",
+        "leather flats"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-hiking-boots",
+      "p": "Waterproof Leather Hiking Boots",
+      "hs": "6403.91",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "hiking boots",
+        "trekking boots",
+        "trail boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-riding-boots",
+      "p": "Knee-High Leather Riding Boots",
+      "hs": "6403.91",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "tall boots",
+        "riding boots",
+        "equestrian boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-mule-clogs",
+      "p": "Backless Leather Mule Clogs",
+      "hs": "6403.99",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "leather mules",
+        "clogs",
+        "slip on mules"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-monk-strap",
+      "p": "Double Monk Strap Leather Shoes",
+      "hs": "6403.59",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "monk strap shoes",
+        "buckle dress shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-cowboy-boots",
+      "p": "Western Leather Cowboy Boots",
+      "hs": "6403.51",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "cowboy boots",
+        "western boots",
+        "roper boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-boat-shoes",
+      "p": "Deck Leather Boat Shoes",
+      "hs": "6403.99",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "boat shoes",
+        "deck shoes",
+        "sailing loafers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-wedge-heels",
+      "p": "Espadrille Leather Wedge Heels",
+      "hs": "6403.99",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "wedge heels",
+        "leather wedges",
+        "summer heels"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-work-boots",
+      "p": "Steel-Toe Leather Work Boots",
+      "hs": "6403.40",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "work boots",
+        "safety boots",
+        "steel toe boots",
+        "construction boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-driving-shoes",
+      "p": "Pebbled Leather Driving Shoes",
+      "hs": "6403.99",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "driving shoes",
+        "car shoes",
+        "rubber stud loafers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-platform-boots",
+      "p": "Chunky Platform Leather Boots",
+      "hs": "6403.91",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "platform boots",
+        "chunky boots",
+        "goth leather boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "leather-slingback-pumps",
+      "p": "Pointed-Toe Leather Slingback Pumps",
+      "hs": "6403.59",
+      "ch": "Ch. 64",
+      "cat": "leather_footwear",
+      "s": [
+        "pumps",
+        "stiletto heels",
+        "leather court shoes",
+        "slingbacks"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "running-shoes",
+      "p": "Running Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "running sneakers",
+        "joggers shoes",
+        "marathon shoes",
+        "athletic shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "mesh-athletic-sneakers",
+      "p": "Breathable Mesh Athletic Sneakers",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "sneakers",
+        "mesh sneakers",
+        "gym trainers",
+        "kicks"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "canvas-high-top-sneakers",
+      "p": "Canvas High-Top Sneakers",
+      "hs": "6404.19",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "canvas shoes",
+        "high tops",
+        "converse style",
+        "plimsolls"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "trail-running-shoes",
+      "p": "Grip-Lug Trail Running Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "trail runners",
+        "off road running shoes",
+        "mountain sneakers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "basketball-sneakers",
+      "p": "High-Ankle Basketball Sneakers",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "basketball shoes",
+        "court kicks",
+        "hoop sneakers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "knit-slip-on-trainers",
+      "p": "Sock-Knit Slip-On Trainers",
+      "hs": "6404.19",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "slip on sneakers",
+        "knit shoes",
+        "walking slip ons"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "cross-training-shoes",
+      "p": "Cross-Training Gym Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "crossfit shoes",
+        "workout shoes",
+        "training sneakers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "tennis-court-shoes",
+      "p": "Hard-Court Tennis Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "tennis sneakers",
+        "pickleball shoes",
+        "court trainers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "waterproof-hiking-sneakers",
+      "p": "Gore-Tex Textile Hiking Sneakers",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "hiking sneakers",
+        "approach shoes",
+        "outdoor trainers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "skate-canvas-shoes",
+      "p": "Vulcanized Skate Canvas Shoes",
+      "hs": "6404.19",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "skate shoes",
+        "skater sneakers",
+        "suede canvas skate"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "walking-cushion-sneakers",
+      "p": "Max-Cushion Everyday Walking Sneakers",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "walking shoes",
+        "comfort sneakers",
+        "orthopedic sneakers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "soccer-cleats",
+      "p": "Synthetic Textile Soccer Cleats",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "football boots",
+        "soccer cleats",
+        "fg cleats",
+        "turf boots"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "cycling-clip-shoes",
+      "p": "Mesh Clip-In Cycling Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "cycling shoes",
+        "spin shoes",
+        "spd bike shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "neoprene-water-shoes",
+      "p": "Quick-Dry Neoprene Water Shoes",
+      "hs": "6404.19",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "water shoes",
+        "aqua socks",
+        "beach shoes",
+        "swim shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "carbon-plate-racers",
+      "p": "Carbon-Plate Marathon Racing Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "super shoes",
+        "carbon running shoes",
+        "race day shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "eva-recovery-slides",
+      "p": "Molded EVA Foam Recovery Slides",
+      "hs": "6402.99",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "slides",
+        "recovery sandals",
+        "pool slides",
+        "foam clogs"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "weightlifting-shoes",
+      "p": "Elevated-Heel Weightlifting Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "lifting shoes",
+        "squat shoes",
+        "olympic lifting shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "indoor-futsal-shoes",
+      "p": "Gum-Sole Indoor Futsal Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "futsal shoes",
+        "indoor soccer shoes",
+        "court shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "badminton-court-shoes",
+      "p": "Non-Marking Badminton Court Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "badminton shoes",
+        "squash shoes",
+        "volleyball shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "kids-velcro-sneakers",
+      "p": "Kids Velcro Mesh Sneakers",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "kids sneakers",
+        "toddler shoes",
+        "children trainers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "barefoot-minimalist-shoes",
+      "p": "Zero-Drop Barefoot Minimalist Shoes",
+      "hs": "6404.11",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "barefoot shoes",
+        "minimalist trainers",
+        "zero drop sneakers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "espadrille-canvas-flats",
+      "p": "Jute-Sole Canvas Espadrille Flats",
+      "hs": "6404.19",
+      "ch": "Ch. 64",
+      "cat": "sneakers_textile",
+      "s": [
+        "espadrilles",
+        "canvas slip ons",
+        "summer canvas shoes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "JP_60PCT_EXCLUDED"
+      ]
+    },
+    {
+      "id": "silicone-phone-case",
+      "p": "Silicone Phone Case",
+      "hs": "3926.90",
+      "ch": "Ch. 39",
+      "cat": "consumer_electronics",
+      "s": [
+        "phone case",
+        "iphone case",
+        "magsafe case",
+        "smartphone cover"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "mechanical-keyboard",
+      "p": "Wireless Mechanical Keyboard",
+      "hs": "8471.60",
+      "ch": "Ch. 84",
+      "cat": "consumer_electronics",
+      "s": [
+        "mechanical keyboard",
+        "gaming keyboard",
+        "bluetooth keyboard",
+        "custom keyboard"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "wireless-earbuds",
+      "p": "True Wireless Bluetooth Earbuds",
+      "hs": "8518.30",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "wireless earbuds",
+        "bluetooth earphones",
+        "tws earbuds",
+        "in-ear headphones"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "power-bank",
+      "p": "20,000mAh USB-C Power Bank",
+      "hs": "8507.60",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "power bank",
+        "portable charger",
+        "battery pack",
+        "external phone battery"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "usbc-gan-charger",
+      "p": "65W USB-C GaN Fast Charger",
+      "hs": "8504.40",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "gan charger",
+        "usb-c charger",
+        "wall charger",
+        "power adapter"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "anc-headphones",
+      "p": "Over-Ear Noise-Cancelling Headphones",
+      "hs": "8518.30",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "headphones",
+        "anc headphones",
+        "wireless headset",
+        "bluetooth headphones"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "wireless-gaming-mouse",
+      "p": "Ergonomic Wireless Gaming Mouse",
+      "hs": "8471.60",
+      "ch": "Ch. 84",
+      "cat": "consumer_electronics",
+      "s": [
+        "computer mouse",
+        "gaming mouse",
+        "bluetooth mouse",
+        "vertical mouse"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "braided-usbc-cable",
+      "p": "Braided USB-C Charging Cable",
+      "hs": "8544.42",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "usb-c cable",
+        "usbc cord",
+        "lightning cable",
+        "charging cable"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "magsafe-wireless-charger",
+      "p": "3-in-1 MagSafe Wireless Charging Pad",
+      "hs": "8504.40",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "wireless charger",
+        "qi charger",
+        "magsafe stand",
+        "charging dock"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "bluetooth-portable-speaker",
+      "p": "Waterproof Bluetooth Portable Speaker",
+      "hs": "8518.21",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "bluetooth speaker",
+        "wireless speaker",
+        "mini speaker",
+        "portable audio"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "aluminum-laptop-stand",
+      "p": "Foldable Aluminum Laptop Stand",
+      "hs": "7616.99",
+      "ch": "Ch. 76",
+      "cat": "consumer_electronics",
+      "s": [
+        "laptop stand",
+        "macbook riser",
+        "desk laptop holder"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "usb-webcam-1080p",
+      "p": "1080p Autofocus USB Webcam",
+      "hs": "8525.89",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "webcam",
+        "streaming camera",
+        "conference camera",
+        "4k webcam"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "usbc-multiport-hub",
+      "p": "7-in-1 USB-C Multiport HDMI Hub",
+      "hs": "8517.62",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "usb hub",
+        "usb-c dongle",
+        "hdmi adapter",
+        "card reader hub"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "smart-fitness-tracker",
+      "p": "AMOLED Smart Fitness Tracker Band",
+      "hs": "8517.62",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "smartwatch",
+        "fitness tracker",
+        "smart band",
+        "wearable watch"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "e-ink-tablet-reader",
+      "p": "E-Ink Digital Book Reader",
+      "hs": "8471.30",
+      "ch": "Ch. 84",
+      "cat": "consumer_electronics",
+      "s": [
+        "e-reader",
+        "kindle style tablet",
+        "e-ink notepad",
+        "digital reader"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "portable-ssd-drive",
+      "p": "NVMe Portable External SSD Drive",
+      "hs": "8523.51",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "external ssd",
+        "portable hard drive",
+        "usb ssd",
+        "flash storage"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "action-camera-4k",
+      "p": "Waterproof 4K Action Camera",
+      "hs": "8525.89",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "action cam",
+        "sports camera",
+        "helmet camera",
+        "vlogging cam"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "gaming-headset-mic",
+      "p": "Surround Sound Gaming Headset with Mic",
+      "hs": "8518.30",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "gaming headset",
+        "pc headset",
+        "esports headphones"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "condenser-usb-mic",
+      "p": "Cardioid Condenser USB Microphone",
+      "hs": "8518.10",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "usb microphone",
+        "podcast mic",
+        "streaming microphone"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "wifi6-mesh-router",
+      "p": "Dual-Band Wi-Fi 6 Mesh Router",
+      "hs": "8517.62",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "wifi router",
+        "mesh wifi",
+        "wireless access point",
+        "modem router"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "smart-home-plug",
+      "p": "Wi-Fi Smart Home Power Plug",
+      "hs": "8536.69",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "smart plug",
+        "smart outlet",
+        "alexa plug",
+        "homekit socket"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "hdmi-21-cable",
+      "p": "Ultra High-Speed 8K HDMI 2.1 Cable",
+      "hs": "8544.42",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "hdmi cable",
+        "displayport cable",
+        "tv video cable"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "digital-drawing-tablet",
+      "p": "Pen Display Digital Drawing Tablet",
+      "hs": "8471.60",
+      "ch": "Ch. 84",
+      "cat": "consumer_electronics",
+      "s": [
+        "drawing tablet",
+        "graphics pad",
+        "stylus tablet"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "car-dash-cam",
+      "p": "Dual-Channel 4K Car Dash Cam",
+      "hs": "8525.89",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "dash cam",
+        "dashboard camera",
+        "car recorder"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "mini-pocket-projector",
+      "p": "Portable 1080p Mini LED Projector",
+      "hs": "8528.62",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "mini projector",
+        "portable projector",
+        "home theater projector"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "phone-gimbal-stabilizer",
+      "p": "3-Axis Smartphone Gimbal Stabilizer",
+      "hs": "9006.91",
+      "ch": "Ch. 90",
+      "cat": "consumer_electronics",
+      "s": [
+        "gimbal",
+        "phone stabilizer",
+        "vlogging tripod"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "smart-doorbell-camera",
+      "p": "Wireless Video Smart Doorbell Camera",
+      "hs": "8525.89",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "video doorbell",
+        "security camera",
+        "wifi doorbell"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "tempered-glass-protector",
+      "p": "Tempered Glass Screen Protector",
+      "hs": "7007.19",
+      "ch": "Ch. 70",
+      "cat": "consumer_electronics",
+      "s": [
+        "screen protector",
+        "iphone glass",
+        "privacy screen glass"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "laptop-docking-station",
+      "p": "Thunderbolt 4 Laptop Docking Station",
+      "hs": "8471.80",
+      "ch": "Ch. 84",
+      "cat": "consumer_electronics",
+      "s": [
+        "docking station",
+        "thunderbolt dock",
+        "dual monitor dock"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "WTO_ITA_ZERO_MFN"
+      ]
+    },
+    {
+      "id": "fast-car-charger",
+      "p": "Dual-Port USB-C Fast Car Charger",
+      "hs": "8504.40",
+      "ch": "Ch. 85",
+      "cat": "consumer_electronics",
+      "s": [
+        "car charger",
+        "12v usb adapter",
+        "auto phone charger"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "vitamin-c-serum",
+      "p": "Vitamin C Serum",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "vitamin c face serum",
+        "brightening serum",
+        "ascorbic acid serum",
+        "skincare serum"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "lip-gloss",
+      "p": "Hydrating Lip Gloss",
+      "hs": "3304.10",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "lip gloss",
+        "lip oil",
+        "lip tint",
+        "plumping gloss"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "sunscreen-spf50",
+      "p": "Mineral Sunscreen SPF 50",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "sunscreen",
+        "sunblock",
+        "spf 50",
+        "uv protection cream"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "hyaluronic-acid-serum",
+      "p": "Hyaluronic Acid Hydrating Serum",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "hyaluronic serum",
+        "hydrating drops",
+        "plumping serum"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "retinol-night-cream",
+      "p": "Retinol Anti-Aging Night Cream",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "retinol cream",
+        "night moisturizer",
+        "anti aging cream",
+        "retinoid"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "niacinamide-serum",
+      "p": "Niacinamide 10% Facial Serum",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "niacinamide",
+        "pore serum",
+        "blemish serum"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "gentle-gel-cleanser",
+      "p": "Gentle Foaming Facial Gel Cleanser",
+      "hs": "3401.30",
+      "ch": "Ch. 34",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "face wash",
+        "facial cleanser",
+        "gel cleanser",
+        "foaming wash"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "matte-liquid-lipstick",
+      "p": "Matte Liquid Lipstick",
+      "hs": "3304.10",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "lipstick",
+        "lip stain",
+        "velvet lip color",
+        "matte lipstick"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "hydrating-sheet-mask",
+      "p": "Collagen Hydrating Sheet Mask Pack",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "sheet mask",
+        "face mask",
+        "k-beauty mask",
+        "facial mask"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "ceramide-moisturizer",
+      "p": "Ceramide Barrier Face Moisturizer",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "face cream",
+        "moisturizer",
+        "barrier cream",
+        "daily lotion"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "waterproof-mascara",
+      "p": "Volumizing Waterproof Mascara",
+      "hs": "3304.20",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "mascara",
+        "lash mascara",
+        "eye makeup",
+        "tubing mascara"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "liquid-foundation",
+      "p": "Dewy Full-Coverage Liquid Foundation",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "foundation",
+        "bb cream",
+        "cc cream",
+        "tinted moisturizer"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "salicylic-acid-toner",
+      "p": "BHA Salicylic Acid Exfoliating Toner",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "toner",
+        "bha toner",
+        "aha exfoliant",
+        "facial essence"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "under-eye-cream",
+      "p": "Peptide Brightening Under-Eye Cream",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "eye cream",
+        "eye serum",
+        "under eye patches",
+        "caffeine eye gel"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "cleansing-balm",
+      "p": "Oil-Based Makeup Cleansing Balm",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "cleansing balm",
+        "makeup remover",
+        "cleansing oil"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "eau-de-parfum",
+      "p": "Eau de Parfum Fragrance Spray",
+      "hs": "3303.00",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "perfume",
+        "cologne",
+        "fragrance",
+        "eau de toilette"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "sulfate-free-shampoo",
+      "p": "Sulfate-Free Repair Shampoo",
+      "hs": "3305.10",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "shampoo",
+        "hair wash",
+        "scalp shampoo",
+        "clarifying shampoo"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "argan-hair-oil",
+      "p": "Moroccan Argan Hair Oil Serum",
+      "hs": "3305.90",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "hair oil",
+        "hair serum",
+        "leave in conditioner",
+        "scalp oil"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "dry-shampoo-spray",
+      "p": "Volumizing Dry Shampoo Spray",
+      "hs": "3305.10",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "dry shampoo",
+        "hair powder",
+        "oil absorbing spray"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "mineral-setting-powder",
+      "p": "Translucent Mineral Setting Powder",
+      "hs": "3304.91",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "setting powder",
+        "face powder",
+        "compact powder",
+        "blush powder"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "lip-sleeping-mask",
+      "p": "Overnight Berry Lip Sleeping Mask",
+      "hs": "3304.10",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "lip mask",
+        "lip balm",
+        "chapstick",
+        "lip salve"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "body-wash-gel",
+      "p": "Botanical Moisturizing Body Wash",
+      "hs": "3401.30",
+      "ch": "Ch. 34",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "body wash",
+        "shower gel",
+        "liquid soap",
+        "hand wash"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "natural-deodorant-stick",
+      "p": "Aluminum-Free Natural Deodorant Stick",
+      "hs": "3307.20",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "deodorant",
+        "antiperspirant",
+        "natural deo"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "makeup-setting-spray",
+      "p": "Long-Wear Makeup Setting Spray",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "setting spray",
+        "facial mist",
+        "rosewater mist"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "tinted-eyebrow-gel",
+      "p": "Sculpting Tinted Eyebrow Gel",
+      "hs": "3304.20",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "brow gel",
+        "eyebrow pencil",
+        "eyeliner",
+        "eyeshadow palette"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "exfoliating-body-scrub",
+      "p": "Sugar & Shea Exfoliating Body Scrub",
+      "hs": "3304.99",
+      "ch": "Ch. 33",
+      "cat": "cosmetics_skincare",
+      "s": [
+        "body scrub",
+        "body polish",
+        "salt scrub",
+        "body lotion"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "plush-toy",
+      "p": "Stuffed Animal Plush Toy",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "plush toy",
+        "plushie",
+        "stuffed animal",
+        "teddy bear"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "strategy-board-game",
+      "p": "Tabletop Strategy Board Game",
+      "hs": "9504.90",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "board game",
+        "family game",
+        "tabletop game",
+        "party game"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "jigsaw-puzzle-1000",
+      "p": "1000-Piece Illustrated Jigsaw Puzzle",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "jigsaw puzzle",
+        "puzzle",
+        "adult puzzle",
+        "wooden puzzle"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "interlocking-building-blocks",
+      "p": "Interlocking Plastic Building Blocks Set",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "building blocks",
+        "lego compatible",
+        "brick set",
+        "construction toy"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "collectible-action-figure",
+      "p": "Articulated Collectible Action Figure",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "action figure",
+        "anime figure",
+        "collectible toy",
+        "statue figurine"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "remote-control-car",
+      "p": "High-Speed Remote Control RC Car",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "rc car",
+        "remote control toy",
+        "rc truck",
+        "toy car"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "wooden-montessori-toy",
+      "p": "Educational Wooden Montessori Toy",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "wooden toy",
+        "montessori toy",
+        "toddler puzzle",
+        "baby learning toy"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "magnetic-building-tiles",
+      "p": "Magnetic Translucent Building Tiles",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "magnetic tiles",
+        "magnet blocks",
+        "stem building tiles"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "trading-card-game-deck",
+      "p": "Collectible Trading Card Game Deck",
+      "hs": "9504.40",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "playing cards",
+        "tcg deck",
+        "card game",
+        "tarot deck"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "vinyl-collectible-figurine",
+      "p": "Blind-Box Vinyl Collectible Figurine",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "blind box",
+        "vinyl toy",
+        "art toy",
+        "designer figurine"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "fashion-doll-set",
+      "p": "Articulated Fashion Doll & Outfit Set",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "doll",
+        "fashion doll",
+        "barbie style doll",
+        "baby doll"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "foam-dart-blaster",
+      "p": "Soft Foam Dart Toy Blaster",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "foam blaster",
+        "nerf style toy",
+        "toy dart gun"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "rpg-polyhedral-dice",
+      "p": "Resin Tabletop RPG Dice Set",
+      "hs": "9504.90",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "rpg dice",
+        "dnd dice",
+        "polyhedral dice",
+        "game dice"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "mini-indoor-drone-toy",
+      "p": "Safe-Guard Mini Indoor Toy Drone",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "toy drone",
+        "kids quadcopter",
+        "mini rc helicopter"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "silicone-baby-teether",
+      "p": "Food-Grade Silicone Baby Teether Toy",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "baby teether",
+        "rattle toy",
+        "infant sensory toy"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "pretend-play-kitchen",
+      "p": "Miniature Pretend Play Kitchen Set",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "play kitchen",
+        "toy food",
+        "kids roleplay set"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "stem-robotics-kit",
+      "p": "DIY Solar STEM Robotics Toy Kit",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "stem kit",
+        "science toy",
+        "robot building kit",
+        "coding toy"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "slime-sensory-kit",
+      "p": "Non-Toxic Sensory Slime Play Kit",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "slime kit",
+        "playdough",
+        "modeling clay toy",
+        "fidget toy"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "wooden-chess-set",
+      "p": "Handcrafted Folding Wooden Chess Set",
+      "hs": "9504.90",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "chess set",
+        "checkers",
+        "backgammon board",
+        "go board"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "model-scale-kit",
+      "p": "Plastic Scale Model Airplane Kit",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "model kit",
+        "gunpla",
+        "scale model",
+        "hobby kit"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "magnetic-speed-cube",
+      "p": "Magnetic 3x3 Speed Puzzle Cube",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "rubiks cube",
+        "speed cube",
+        "brain teaser puzzle"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "dollhouse-furniture-set",
+      "p": "Wooden Miniature Dollhouse Furniture",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "dollhouse",
+        "miniature furniture",
+        "doll accessories"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "die-cast-model-car",
+      "p": "1:18 Scale Die-Cast Model Car",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "diecast car",
+        "hot wheels style",
+        "metal toy car"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "finger-skateboard-set",
+      "p": "Pro Wood Finger Skateboard Ramp Set",
+      "hs": "9503.00",
+      "ch": "Ch. 95",
+      "cat": "toys_games",
+      "s": [
+        "fingerboard",
+        "mini skateboard",
+        "desk toy"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR"
+      ]
+    },
+    {
+      "id": "ceramic-mug",
+      "p": "Ceramic Mug",
+      "hs": "6912.00",
+      "ch": "Ch. 69",
+      "cat": "home_kitchen",
+      "s": [
+        "coffee mug",
+        "stoneware mug",
+        "ceramic cup",
+        "tea mug"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "cast-iron-skillet",
+      "p": "Pre-Seasoned Cast Iron Skillet",
+      "hs": "7323.91",
+      "ch": "Ch. 73",
+      "cat": "home_kitchen",
+      "s": [
+        "cast iron pan",
+        "skillet",
+        "frying pan",
+        "dutch oven"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "led-desk-lamp",
+      "p": "Dimmable LED Desk Lamp",
+      "hs": "9405.21",
+      "ch": "Ch. 94",
+      "cat": "home_kitchen",
+      "s": [
+        "desk lamp",
+        "led lamp",
+        "table lamp",
+        "reading light"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "insulated-stainless-tumbler",
+      "p": "40oz Insulated Stainless Steel Tumbler",
+      "hs": "9617.00",
+      "ch": "Ch. 96",
+      "cat": "home_kitchen",
+      "s": [
+        "tumbler",
+        "water bottle",
+        "thermos",
+        "vacuum flask"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "nonstick-frying-pan",
+      "p": "Ceramic-Coated Non-Stick Frying Pan",
+      "hs": "7615.10",
+      "ch": "Ch. 76",
+      "cat": "home_kitchen",
+      "s": [
+        "nonstick pan",
+        "saute pan",
+        "wok",
+        "saucepan"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "stainless-chef-knife",
+      "p": "8-Inch High-Carbon Stainless Chef Knife",
+      "hs": "8211.92",
+      "ch": "Ch. 82",
+      "cat": "home_kitchen",
+      "s": [
+        "chef knife",
+        "kitchen knife",
+        "santoku knife",
+        "knife set"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "pourover-coffee-dripper",
+      "p": "Glass & Ceramic Pour-Over Coffee Dripper",
+      "hs": "6912.00",
+      "ch": "Ch. 69",
+      "cat": "home_kitchen",
+      "s": [
+        "pour over coffee",
+        "v60 dripper",
+        "coffee maker",
+        "chemex style"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "glass-food-containers",
+      "p": "Borosilicate Glass Food Storage Containers",
+      "hs": "7013.49",
+      "ch": "Ch. 70",
+      "cat": "home_kitchen",
+      "s": [
+        "meal prep containers",
+        "glass tupperware",
+        "food storage",
+        "lunch box"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "bamboo-cutting-board",
+      "p": "Organic Bamboo Kitchen Cutting Board",
+      "hs": "4419.11",
+      "ch": "Ch. 44",
+      "cat": "home_kitchen",
+      "s": [
+        "cutting board",
+        "chopping board",
+        "charcuterie board"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "french-press-maker",
+      "p": "Double-Wall French Press Coffee Maker",
+      "hs": "7013.49",
+      "ch": "Ch. 70",
+      "cat": "home_kitchen",
+      "s": [
+        "french press",
+        "coffee plunger",
+        "tea infuser pot"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "silicone-baking-mat",
+      "p": "Non-Stick Silicone Baking Mat Set",
+      "hs": "3924.10",
+      "ch": "Ch. 39",
+      "cat": "home_kitchen",
+      "s": [
+        "baking mat",
+        "silicone spatula",
+        "kitchen utensils",
+        "bakeware"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "soy-wax-scented-candle",
+      "p": "Aromatherapy Soy Wax Scented Candle",
+      "hs": "3406.00",
+      "ch": "Ch. 34",
+      "cat": "home_kitchen",
+      "s": [
+        "scented candle",
+        "soy candle",
+        "jar candle",
+        "home fragrance"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "ceramic-dinnerware-set",
+      "p": "12-Piece Stoneware Ceramic Dinnerware Set",
+      "hs": "6912.00",
+      "ch": "Ch. 69",
+      "cat": "home_kitchen",
+      "s": [
+        "dinner plates",
+        "ceramic bowls",
+        "dish set",
+        "tableware"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "electric-milk-frother",
+      "p": "Handheld Electric Milk Frother Whisk",
+      "hs": "8509.40",
+      "ch": "Ch. 85",
+      "cat": "home_kitchen",
+      "s": [
+        "milk frother",
+        "matcha whisk",
+        "mini kitchen mixer"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "stainless-stockpot",
+      "p": "Tri-Ply Stainless Steel Stockpot",
+      "hs": "7323.93",
+      "ch": "Ch. 73",
+      "cat": "home_kitchen",
+      "s": [
+        "stockpot",
+        "soup pot",
+        "stainless cookware",
+        "steamer pot"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "linen-throw-pillow-cover",
+      "p": "Washed Linen Throw Pillow Cover",
+      "hs": "6304.92",
+      "ch": "Ch. 63",
+      "cat": "home_kitchen",
+      "s": [
+        "pillow cover",
+        "cushion cover",
+        "throw pillow",
+        "home decor"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "airtight-pantry-organizers",
+      "p": "Clear Airtight Plastic Pantry Organizers",
+      "hs": "3924.10",
+      "ch": "Ch. 39",
+      "cat": "home_kitchen",
+      "s": [
+        "pantry storage",
+        "fridge organizer",
+        "storage bins",
+        "cereal dispenser"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "microfiber-bed-sheet-set",
+      "p": "4-Piece Bamboo & Cotton Bed Sheet Set",
+      "hs": "6302.31",
+      "ch": "Ch. 63",
+      "cat": "home_kitchen",
+      "s": [
+        "bed sheets",
+        "duvet cover",
+        "bedding set",
+        "pillowcases"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "weighted-cotton-blanket",
+      "p": "15lb Breathable Weighted Cotton Blanket",
+      "hs": "6301.30",
+      "ch": "Ch. 63",
+      "cat": "home_kitchen",
+      "s": [
+        "weighted blanket",
+        "throw blanket",
+        "fleece blanket",
+        "quilt"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "glass-water-carafe",
+      "p": "Fluted Borosilicate Glass Water Carafe",
+      "hs": "7013.37",
+      "ch": "Ch. 70",
+      "cat": "home_kitchen",
+      "s": [
+        "water pitcher",
+        "glass carafe",
+        "wine glasses",
+        "drinking glasses"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "spice-rack-organizer",
+      "p": "Countertop Metal Spice Rack Organizer",
+      "hs": "7323.99",
+      "ch": "Ch. 73",
+      "cat": "home_kitchen",
+      "s": [
+        "spice rack",
+        "kitchen organizer",
+        "spice jars"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "velvet-hangers-set",
+      "p": "Non-Slip Velvet Closet Hangers Pack",
+      "hs": "3924.90",
+      "ch": "Ch. 39",
+      "cat": "home_kitchen",
+      "s": [
+        "clothes hangers",
+        "closet organizer",
+        "storage hangers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "digital-kitchen-scale",
+      "p": "Precision Digital Coffee & Kitchen Scale",
+      "hs": "8423.10",
+      "ch": "Ch. 84",
+      "cat": "home_kitchen",
+      "s": [
+        "kitchen scale",
+        "food scale",
+        "espresso scale",
+        "gram scale"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "ceramic-flower-vase",
+      "p": "Minimalist Matte Ceramic Flower Vase",
+      "hs": "6913.90",
+      "ch": "Ch. 69",
+      "cat": "home_kitchen",
+      "s": [
+        "ceramic vase",
+        "flower pot",
+        "planter",
+        "home centerpiece"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "stainless-cutlery-set",
+      "p": "20-Piece Stainless Steel Flatware Cutlery Set",
+      "hs": "8215.20",
+      "ch": "Ch. 82",
+      "cat": "home_kitchen",
+      "s": [
+        "flatware",
+        "silverware",
+        "cutlery set",
+        "spoons forks knives"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "dish-drying-rack",
+      "p": "Rustproof Over-Sink Dish Drying Rack",
+      "hs": "7323.93",
+      "ch": "Ch. 73",
+      "cat": "home_kitchen",
+      "s": [
+        "dish rack",
+        "sink caddy",
+        "kitchen drainer"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "acoustic-felt-wall-panels",
+      "p": "Wood-Slat Acoustic Felt Wall Panels",
+      "hs": "4418.99",
+      "ch": "Ch. 44",
+      "cat": "home_kitchen",
+      "s": [
+        "wall panels",
+        "soundproofing panels",
+        "wall decor"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "double-wall-espresso-cups",
+      "p": "Double-Wall Glass Espresso Cups",
+      "hs": "7013.37",
+      "ch": "Ch. 70",
+      "cat": "home_kitchen",
+      "s": [
+        "espresso cup",
+        "glass coffee mug",
+        "latte glass"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "sterling-silver-ring",
+      "p": "Sterling Silver Ring",
+      "hs": "7113.11",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "silver ring",
+        "925 sterling ring",
+        "band ring",
+        "promise ring"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "automatic-mechanical-watch",
+      "p": "Automatic Mechanical Wristwatch",
+      "hs": "9102.21",
+      "ch": "Ch. 91",
+      "cat": "watches_jewelry",
+      "s": [
+        "automatic watch",
+        "mechanical watch",
+        "wristwatch",
+        "self winding watch"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "gold-plated-necklace",
+      "p": "18K Gold-Plated Pendant Necklace",
+      "hs": "7117.19",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "necklace",
+        "gold necklace",
+        "pendant",
+        "chain necklace"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "quartz-dress-wristwatch",
+      "p": "Minimalist Quartz Dress Wristwatch",
+      "hs": "9102.11",
+      "ch": "Ch. 91",
+      "cat": "watches_jewelry",
+      "s": [
+        "quartz watch",
+        "analog watch",
+        "mens watch",
+        "womens watch"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "freshwater-pearl-earrings",
+      "p": "Freshwater Pearl Drop Earrings",
+      "hs": "7116.10",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "pearl earrings",
+        "drop earrings",
+        "bridal earrings"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "stainless-diver-watch",
+      "p": "200M Stainless Steel Diver Watch",
+      "hs": "9102.21",
+      "ch": "Ch. 91",
+      "cat": "watches_jewelry",
+      "s": [
+        "dive watch",
+        "diver watch",
+        "sport watch",
+        "steel wristwatch"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "chunky-gold-hoops",
+      "p": "Hypoallergenic Chunky Gold Hoop Earrings",
+      "hs": "7117.19",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "hoop earrings",
+        "gold earrings",
+        "earrings",
+        "huggie hoops"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "tennis-cz-bracelet",
+      "p": "Cubic Zirconia Tennis Bracelet",
+      "hs": "7117.19",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "tennis bracelet",
+        "bracelet",
+        "bangle",
+        "silver bracelet"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "titanium-wedding-band",
+      "p": "Brushed Titanium Wedding Band Ring",
+      "hs": "7117.19",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "wedding band",
+        "mens ring",
+        "titanium ring",
+        "tungsten ring"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "enamel-charm-bracelet",
+      "p": "Gold-Plated Enamel Charm Bracelet",
+      "hs": "7117.19",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "charm bracelet",
+        "beaded bracelet",
+        "anklet bracelet"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "minimalist-signet-ring",
+      "p": "Engravable Stainless Steel Signet Ring",
+      "hs": "7117.19",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "signet ring",
+        "pinky ring",
+        "steel ring"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "smartwatch-leather-strap",
+      "p": "Replacement Leather Watch Strap Band",
+      "hs": "9113.90",
+      "ch": "Ch. 91",
+      "cat": "watches_jewelry",
+      "s": [
+        "watch band",
+        "watch strap",
+        "apple watch strap",
+        "metal watch band"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "vintage-pocket-watch",
+      "p": "Mechanical Skeleton Pocket Watch",
+      "hs": "9102.99",
+      "ch": "Ch. 91",
+      "cat": "watches_jewelry",
+      "s": [
+        "pocket watch",
+        "chain watch",
+        "vintage timepiece"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "layered-chain-necklace",
+      "p": "Layered Herringbone Chain Necklace",
+      "hs": "7117.19",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "herringbone chain",
+        "layered necklace",
+        "cuban link chain"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "crystal-stud-earrings",
+      "p": "Sterling Silver Crystal Stud Earrings",
+      "hs": "7113.11",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "stud earrings",
+        "diamond simulant studs",
+        "ear studs"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "gemstone-cocktail-ring",
+      "p": "Lab-Created Gemstone Cocktail Ring",
+      "hs": "7113.11",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "gemstone ring",
+        "birthstone ring",
+        "engagement ring",
+        "moissanite ring"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "mens-leather-cuff",
+      "p": "Braided Leather & Steel Cuff Bracelet",
+      "hs": "7117.90",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "mens bracelet",
+        "leather bracelet",
+        "cuff bangle"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "chronograph-wristwatch",
+      "p": "Quartz Racing Chronograph Wristwatch",
+      "hs": "9102.11",
+      "ch": "Ch. 91",
+      "cat": "watches_jewelry",
+      "s": [
+        "chronograph watch",
+        "pilot watch",
+        "field watch"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "gold-vermeil-anklet",
+      "p": "18K Gold Vermeil Chain Anklet",
+      "hs": "7113.11",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "anklet",
+        "ankle bracelet",
+        "vermeil jewelry"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "enamel-lapel-pin",
+      "p": "Collectible Cloisonné Enamel Lapel Pin",
+      "hs": "7117.19",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "enamel pin",
+        "brooch",
+        "lapel pin",
+        "collar pin"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "pearl-choker-necklace",
+      "p": "Baroque Pearl Choker Necklace",
+      "hs": "7116.10",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "pearl necklace",
+        "choker",
+        "pearl strand"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "engraved-cufflinks-set",
+      "p": "Stainless Steel Cufflinks & Tie Clip Set",
+      "hs": "7117.11",
+      "ch": "Ch. 71",
+      "cat": "watches_jewelry",
+      "s": [
+        "cufflinks",
+        "tie bar",
+        "mens formal jewelry"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "whey-protein-powder",
+      "p": "Whey Protein Isolate Powder",
+      "hs": "2106.10",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "protein powder",
+        "whey protein",
+        "fitness supplement",
+        "nutrition shake"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "daily-multivitamin",
+      "p": "Daily Multivitamin Capsules",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "vitamins",
+        "multivitamin",
+        "dietary supplement",
+        "health capsules"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "ceremonial-matcha-tea",
+      "p": "Ceremonial Grade Matcha Green Tea",
+      "hs": "0902.10",
+      "ch": "Ch. 09",
+      "cat": "supplements_food",
+      "s": [
+        "matcha",
+        "green tea powder",
+        "japanese matcha",
+        "organic tea"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "collagen-peptides",
+      "p": "Hydrolyzed Collagen Peptides Powder",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "collagen",
+        "collagen powder",
+        "marine collagen",
+        "beauty supplement"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "creatine-monohydrate",
+      "p": "Micronized Creatine Monohydrate Powder",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "creatine",
+        "gym supplement",
+        "muscle powder"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "electrolyte-hydration-mix",
+      "p": "Zero-Sugar Electrolyte Hydration Powder",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "electrolytes",
+        "hydration packets",
+        "sports drink mix"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "omega3-fish-oil",
+      "p": "Triple-Strength Omega-3 Fish Oil Softgels",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "fish oil",
+        "omega 3",
+        "epa dha softgels",
+        "krill oil"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "magnesium-glycinate",
+      "p": "Magnesium Glycinate Sleep Capsules",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "magnesium",
+        "sleep supplement",
+        "mineral capsules"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "probiotic-capsules",
+      "p": "50B CFU Probiotic Gut Health Capsules",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "probiotics",
+        "prebiotic",
+        "gut health supplement",
+        "digestive enzymes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "vitamin-d3-k2-drops",
+      "p": "Liquid Vitamin D3 + K2 Drops",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "vitamin d3",
+        "vitamin drops",
+        "immunity supplement"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "acv-gummies",
+      "p": "Apple Cider Vinegar Vitamin Gummies",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "vitamin gummies",
+        "acv gummies",
+        "chewable supplements"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "ashwagandha-capsules",
+      "p": "Organic Ashwagandha Root Extract Capsules",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "ashwagandha",
+        "adaptogen",
+        "herbal supplement",
+        "stress relief"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "specialty-coffee-beans",
+      "p": "Single-Origin Whole Roasted Coffee Beans",
+      "hs": "0901.21",
+      "ch": "Ch. 09",
+      "cat": "supplements_food",
+      "s": [
+        "coffee beans",
+        "espresso beans",
+        "ground coffee",
+        "specialty coffee"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "loose-leaf-oolong-tea",
+      "p": "Organic Loose-Leaf Oolong & Black Tea",
+      "hs": "0902.30",
+      "ch": "Ch. 09",
+      "cat": "supplements_food",
+      "s": [
+        "loose leaf tea",
+        "oolong tea",
+        "herbal tea",
+        "tea bags"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "artisan-dark-chocolate",
+      "p": "70% Single-Origin Dark Chocolate Bar",
+      "hs": "1806.32",
+      "ch": "Ch. 18",
+      "cat": "supplements_food",
+      "s": [
+        "dark chocolate",
+        "chocolate bar",
+        "cacao snacks",
+        "confectionery"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "freeze-dried-fruit-snacks",
+      "p": "Crisp Freeze-Dried Strawberry Fruit Snacks",
+      "hs": "0813.40",
+      "ch": "Ch. 08",
+      "cat": "supplements_food",
+      "s": [
+        "dried fruit",
+        "healthy snacks",
+        "fruit chips",
+        "packaged snacks"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "melatonin-sleep-gummies",
+      "p": "Melatonin & L-Theanine Sleep Gummies",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "melatonin",
+        "sleep gummies",
+        "nighttime supplement"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "pre-workout-powder",
+      "p": "Nitric Oxide Pre-Workout Energy Powder",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "pre workout",
+        "energy powder",
+        "bcaa amino acids"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "lions-mane-extract",
+      "p": "Lion's Mane Functional Mushroom Powder",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "mushroom coffee",
+        "lions mane",
+        "reishi extract",
+        "nootropic"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "plant-pea-protein",
+      "p": "Organic Plant-Based Pea Protein Powder",
+      "hs": "2106.10",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "vegan protein",
+        "pea protein",
+        "plant protein"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "biotin-hair-gummies",
+      "p": "Biotin & Keratin Hair Skin Nails Gummies",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "biotin",
+        "hair vitamins",
+        "beauty gummies"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "sea-moss-capsules",
+      "p": "Wildcrafted Irish Sea Moss Capsules",
+      "hs": "2106.90",
+      "ch": "Ch. 21",
+      "cat": "supplements_food",
+      "s": [
+        "sea moss",
+        "superfood greens",
+        "spirulina powder"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "manuka-honey-jar",
+      "p": "UMF 15+ Raw Manuka Honey Jar",
+      "hs": "0409.00",
+      "ch": "Ch. 04",
+      "cat": "supplements_food",
+      "s": [
+        "manuka honey",
+        "raw honey",
+        "organic honey"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "gourmet-ramen-pack",
+      "p": "Air-Dried Gourmet Instant Ramen Noodle Pack",
+      "hs": "1902.30",
+      "ch": "Ch. 19",
+      "cat": "supplements_food",
+      "s": [
+        "ramen noodles",
+        "instant noodles",
+        "asian snacks",
+        "pasta"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK",
+        "REDUCED_VAT_FOOD"
+      ]
+    },
+    {
+      "id": "hardcover-art-book",
+      "p": "Hardcover Fine Art Monograph Book",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "art book",
+        "hardcover book",
+        "coffee table book",
+        "printed book"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "manga-graphic-novel",
+      "p": "Printed Manga Graphic Novel Volume",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "manga",
+        "graphic novel",
+        "japanese comic",
+        "comic book"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "illustrated-cookbook",
+      "p": "Hardcover Illustrated Recipe Cookbook",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "cookbook",
+        "recipe book",
+        "culinary book"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "college-textbook",
+      "p": "University Academic College Textbook",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "textbook",
+        "study guide",
+        "educational book",
+        "science book"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "paperback-fiction-novel",
+      "p": "Softcover Trade Paperback Fiction Novel",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "paperback",
+        "novel",
+        "fiction book",
+        "books"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "childrens-picture-book",
+      "p": "Board & Picture Children's Story Book",
+      "hs": "4903.00",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "children book",
+        "kids picture book",
+        "baby board book"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "comic-book-issue",
+      "p": "Single-Issue Illustrated Comic Book",
+      "hs": "4902.90",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "comics",
+        "comic issue",
+        "periodical magazine"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "technical-reference-manual",
+      "p": "Software & Engineering Reference Manual",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "technical book",
+        "programming book",
+        "user manual",
+        "handbook"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "travel-guidebook",
+      "p": "Printed City & Country Travel Guidebook",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "travel guide",
+        "map book",
+        "atlas",
+        "pocket guide"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "photography-book",
+      "p": "Large-Format Photography Book",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "photo book",
+        "photography album",
+        "visual book"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "architecture-monograph",
+      "p": "Architectural Design Monograph Book",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "architecture book",
+        "design book",
+        "interior design book"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "language-workbook",
+      "p": "Printed Foreign Language Learning Workbook",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "workbook",
+        "japanese textbook",
+        "language book",
+        "dictionary"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "printed-sheet-music",
+      "p": "Bound Piano & Guitar Sheet Music Book",
+      "hs": "4904.00",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "sheet music",
+        "songbook",
+        "music score"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "tabletop-rpg-rulebook",
+      "p": "Hardcover Tabletop RPG Campaign Rulebook",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "rpg book",
+        "dnd rulebook",
+        "game manual"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "adult-coloring-book",
+      "p": "Botanical Adult Coloring Book",
+      "hs": "4903.00",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "coloring book",
+        "activity book",
+        "drawing book"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "botanical-field-guide",
+      "p": "Illustrated Wildlife & Botanical Field Guide",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "field guide",
+        "nature book",
+        "bird guide"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "printed-wall-calendar",
+      "p": "Spiral-Bound Printed Art Wall Calendar",
+      "hs": "4910.00",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "wall calendar",
+        "desk calendar",
+        "printed calendar"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "independent-zine-magazine",
+      "p": "Printed Independent Art Magazine & Zine",
+      "hs": "4902.90",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "magazine",
+        "zine",
+        "quarterly journal",
+        "periodical"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "poetry-anthology",
+      "p": "Clothbound Poetry Anthology Book",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "poetry book",
+        "literature",
+        "classic novel"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "business-strategy-book",
+      "p": "Entrepreneurship & Business Strategy Paperback",
+      "hs": "4901.99",
+      "ch": "Ch. 49",
+      "cat": "books_printed",
+      "s": [
+        "business book",
+        "self help book",
+        "finance book",
+        "nonfiction"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "REDUCED_VAT_BOOK"
+      ]
+    },
+    {
+      "id": "ceramic-brake-pads",
+      "p": "Ceramic Disc Brake Pad Set",
+      "hs": "8708.30",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "brake pads",
+        "car brakes",
+        "auto parts",
+        "disc brakes"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "led-headlight-bulb-kit",
+      "p": "High-Lumen LED Headlight Bulb Kit",
+      "hs": "8512.20",
+      "ch": "Ch. 85",
+      "cat": "auto_parts",
+      "s": [
+        "headlight bulb",
+        "led headlights",
+        "car lights",
+        "fog lights"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "cabin-air-filter",
+      "p": "Activated Carbon Cabin Air Filter",
+      "hs": "8421.39",
+      "ch": "Ch. 84",
+      "cat": "auto_parts",
+      "s": [
+        "air filter",
+        "cabin filter",
+        "engine air filter",
+        "hvac filter"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "engine-oil-filter",
+      "p": "Spin-On Synthetic Engine Oil Filter",
+      "hs": "8421.23",
+      "ch": "Ch. 84",
+      "cat": "auto_parts",
+      "s": [
+        "oil filter",
+        "fuel filter",
+        "car filter"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "all-weather-floor-mats",
+      "p": "Custom-Fit TPE All-Weather Car Floor Mats",
+      "hs": "3926.90",
+      "ch": "Ch. 39",
+      "cat": "auto_parts",
+      "s": [
+        "car floor mats",
+        "rubber car mats",
+        "trunk liner"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "silicone-wiper-blades",
+      "p": "Beam Silicone Windshield Wiper Blades",
+      "hs": "8512.90",
+      "ch": "Ch. 85",
+      "cat": "auto_parts",
+      "s": [
+        "wiper blades",
+        "windshield wipers",
+        "car wipers"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "coilover-suspension-kit",
+      "p": "Adjustable Coilover Suspension Strut Kit",
+      "hs": "8708.80",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "coilovers",
+        "shock absorbers",
+        "struts",
+        "car suspension"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "carbon-rear-spoiler",
+      "p": "ABS & Carbon-Fiber Trunk Rear Spoiler Wing",
+      "hs": "8708.29",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "car spoiler",
+        "front lip",
+        "body kit",
+        "bumper diffuser"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "replacement-side-mirror",
+      "p": "Heated Replacement Side View Wing Mirror",
+      "hs": "7009.10",
+      "ch": "Ch. 70",
+      "cat": "auto_parts",
+      "s": [
+        "side mirror",
+        "wing mirror",
+        "car mirror",
+        "rearview mirror"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "exhaust-muffler-tip",
+      "p": "Stainless Steel Performance Exhaust Muffler",
+      "hs": "8708.92",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "exhaust tip",
+        "muffler",
+        "catback exhaust",
+        "car exhaust"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "brake-rotor-disc-set",
+      "p": "Drilled & Slotted Brake Rotor Disc Set",
+      "hs": "8708.30",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "brake rotors",
+        "brake discs",
+        "car rotors"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "cold-air-intake-kit",
+      "p": "Aluminum Performance Cold Air Intake Kit",
+      "hs": "8409.91",
+      "ch": "Ch. 84",
+      "cat": "auto_parts",
+      "s": [
+        "cold air intake",
+        "turbo intake",
+        "air intake pipe"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "iridium-spark-plugs",
+      "p": "Iridium Ignition Spark Plug Set",
+      "hs": "8511.10",
+      "ch": "Ch. 85",
+      "cat": "auto_parts",
+      "s": [
+        "spark plugs",
+        "ignition coil",
+        "engine plugs"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "car-roof-rack-crossbars",
+      "p": "Lockable Aluminum Roof Rack Crossbars",
+      "hs": "8708.99",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "roof rack",
+        "cargo bars",
+        "bike rack",
+        "roof carrier"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "fuel-injector-nozzle",
+      "p": "OEM Replacement Fuel Injector Nozzle",
+      "hs": "8409.91",
+      "ch": "Ch. 84",
+      "cat": "auto_parts",
+      "s": [
+        "fuel injector",
+        "throttle body",
+        "car sensor"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "motorcycle-helmet-visor",
+      "p": "Anti-Scratch Motorcycle Helmet Shield Visor",
+      "hs": "3926.90",
+      "ch": "Ch. 39",
+      "cat": "auto_parts",
+      "s": [
+        "motorcycle visor",
+        "bike accessories",
+        "moto parts"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "car-alternator-unit",
+      "p": "12V High-Output Replacement Car Alternator",
+      "hs": "8511.50",
+      "ch": "Ch. 85",
+      "cat": "auto_parts",
+      "s": [
+        "alternator",
+        "starter motor",
+        "car generator"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "leather-car-seat-covers",
+      "p": "Waterproof PU Leather Car Seat Covers",
+      "hs": "8708.29",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "seat covers",
+        "car interior",
+        "steering wheel cover"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "wheel-spacer-adapter",
+      "p": "Forged Aluminum Wheel Spacer Adapter Kit",
+      "hs": "8708.70",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "wheel spacers",
+        "lug nuts",
+        "alloy rim",
+        "wheel hub"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "radiator-cooling-fan",
+      "p": "Electric Engine Radiator Cooling Fan",
+      "hs": "8708.91",
+      "ch": "Ch. 87",
+      "cat": "auto_parts",
+      "s": [
+        "car radiator",
+        "cooling fan",
+        "intercooler"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "led-tail-light-assembly",
+      "p": "Sequential LED Tail Light Assembly",
+      "hs": "8512.20",
+      "ch": "Ch. 85",
+      "cat": "auto_parts",
+      "s": [
+        "tail lights",
+        "brake light",
+        "turn signal lamp"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "timing-belt-tensioner",
+      "p": "Engine Timing Belt & Tensioner Kit",
+      "hs": "4010.35",
+      "ch": "Ch. 40",
+      "cat": "auto_parts",
+      "s": [
+        "timing belt",
+        "serpentine belt",
+        "water pump kit"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "yoga-mat",
+      "p": "Non-Slip TPE Yoga Mat",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "yoga mat",
+        "exercise mat",
+        "pilates mat",
+        "fitness mat"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "pickleball-paddle-set",
+      "p": "Carbon Fiber Pickleball Paddle Set",
+      "hs": "9506.59",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "pickleball paddle",
+        "pickleball racket",
+        "paddle set"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "adjustable-dumbbell-set",
+      "p": "Adjustable Cast-Iron Dumbbell Weight Set",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "dumbbells",
+        "free weights",
+        "home gym weights",
+        "barbell"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "resistance-exercise-bands",
+      "p": "Fabric & Latex Resistance Exercise Bands",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "resistance bands",
+        "booty bands",
+        "pull up bands",
+        "workout bands"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "ultralight-camping-tent",
+      "p": "2-Person Ultralight Backpacking Tent",
+      "hs": "6306.22",
+      "ch": "Ch. 63",
+      "cat": "sporting_goods",
+      "s": [
+        "camping tent",
+        "backpacking tent",
+        "outdoor tent",
+        "hiking shelter"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ],
+      "tv": 1
+    },
+    {
+      "id": "insulated-sleeping-pad",
+      "p": "Ultralight Inflatable Camping Sleeping Pad",
+      "hs": "3926.90",
+      "ch": "Ch. 39",
+      "cat": "sporting_goods",
+      "s": [
+        "sleeping pad",
+        "camping mat",
+        "sleeping bag",
+        "air mattress"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "foam-massage-roller",
+      "p": "High-Density Muscle Foam Massage Roller",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "foam roller",
+        "yoga block",
+        "recovery roller",
+        "lacrosse ball"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "cast-iron-kettlebell",
+      "p": "Powder-Coated Cast Iron Kettlebell",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "kettlebell",
+        "gym kettlebell",
+        "weight training"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "trekking-hiking-poles",
+      "p": "Collapsible Carbon Fiber Trekking Poles",
+      "hs": "6602.00",
+      "ch": "Ch. 66",
+      "cat": "sporting_goods",
+      "s": [
+        "trekking poles",
+        "hiking sticks",
+        "walking poles"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "badminton-racket-set",
+      "p": "Graphite Badminton Racket & Shuttlecock Set",
+      "hs": "9506.59",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "badminton racket",
+        "shuttlecock",
+        "racquet set"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "tennis-graphite-racket",
+      "p": "Strung Graphite Tennis Racket",
+      "hs": "9506.51",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "tennis racket",
+        "tennis racquet",
+        "tennis balls"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "inflatable-paddleboard",
+      "p": "Inflatable Stand-Up Paddleboard (SUP) Kit",
+      "hs": "9506.29",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "paddleboard",
+        "sup board",
+        "surfboard",
+        "kayak paddle"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "speed-jump-rope",
+      "p": "Weighted Ball-Bearing Speed Jump Rope",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "jump rope",
+        "skipping rope",
+        "cardio rope"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "doorway-pullup-bar",
+      "p": "No-Screw Doorway Pull-Up & Chin-Up Bar",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "pull up bar",
+        "chin up bar",
+        "calisthenics bar"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "swimming-antifog-goggles",
+      "p": "Polarized Anti-Fog Swimming Goggles",
+      "hs": "9004.90",
+      "ch": "Ch. 90",
+      "cat": "sporting_goods",
+      "s": [
+        "swim goggles",
+        "swimming cap",
+        "snorkel mask"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "cycling-bike-helmet",
+      "p": "MIPS Ventilated Road Cycling Bike Helmet",
+      "hs": "6506.10",
+      "ch": "Ch. 65",
+      "cat": "sporting_goods",
+      "s": [
+        "bike helmet",
+        "cycling helmet",
+        "mtb helmet",
+        "skate helmet"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "golf-club-headcovers",
+      "p": "Waterproof Golf Club Driver Headcovers",
+      "hs": "9506.39",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "golf accessories",
+        "golf balls",
+        "golf tees",
+        "golf bag"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "portable-camping-hammock",
+      "p": "Parachute Nylon Portable Camping Hammock",
+      "hs": "6306.90",
+      "ch": "Ch. 63",
+      "cat": "sporting_goods",
+      "s": [
+        "camping hammock",
+        "travel hammock",
+        "outdoor gear"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "weightlifting-gym-belt",
+      "p": "Padded Weightlifting Lumbar Support Belt",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "lifting belt",
+        "gym belt",
+        "wrist wraps",
+        "knee sleeves"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "boxing-training-gloves",
+      "p": "14oz PU Sparring Boxing Training Gloves",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "boxing gloves",
+        "mma gloves",
+        "punching bag",
+        "hand wraps"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "complete-skateboard-deck",
+      "p": "7-Ply Maple Complete Skateboard Deck",
+      "hs": "9506.99",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "skateboard",
+        "longboard",
+        "cruiser board",
+        "scooter"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "carbon-fishing-rod",
+      "p": "Telescopic Carbon Fiber Spinning Fishing Rod",
+      "hs": "9507.10",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "fishing rod",
+        "fishing reel",
+        "tackle box",
+        "fishing lures"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "ski-snowboard-goggles",
+      "p": "Magnetic Anti-Fog Ski & Snowboard Goggles",
+      "hs": "9004.90",
+      "ch": "Ch. 90",
+      "cat": "sporting_goods",
+      "s": [
+        "ski goggles",
+        "snowboard goggles",
+        "winter sports"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    },
+    {
+      "id": "balance-wobble-board",
+      "p": "Wooden Core Balance Stability Wobble Board",
+      "hs": "9506.91",
+      "ch": "Ch. 95",
+      "cat": "sporting_goods",
+      "s": [
+        "balance board",
+        "ab roller",
+        "push up bars",
+        "pilates ring"
+      ],
+      "f": [
+        "EU_MULTI_HS_3EUR",
+        "US_SEC301_RISK"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, or e-commerce models, please cite it using these metadata."
+type: dataset
+title: "Global De Minimis, US Section 321 Repeal & EU €3+€2 Tariff Reference Dataset (2026–2028)"
+version: "2027.1.0"
+date-released: "2026-12-29"
+license: CC-BY-4.0
+url: "https://dutymeter.com/de-minimis-thresholds-2026/"
+repository-code: "https://github.com/folkkey/global-de-minimis-tariff-dataset-2027"
+authors:
+  - name: "DutyMeter"
+    website: "https://dutymeter.com/"
+keywords:
+  - "de minimis"
+  - "customs duty"
+  - "section 321"
+  - "EU IOSS"
+  - "EU 3 euro flat duty"
+  - "landed cost"
+  - "cross-border e-commerce"
+  - "HS codes"

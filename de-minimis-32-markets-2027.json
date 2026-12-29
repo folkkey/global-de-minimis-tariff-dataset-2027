@@ -1,0 +1,1431 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "dutymeter-de-minimis-32-markets",
+  "marketCount": 32,
+  "generatedBy": "DutyMeter deterministic TypeScript engine",
+  "sourceUrl": "https://dutymeter.com/",
+  "explorerUrl": "https://dutymeter.com/de-minimis-thresholds-2026/",
+  "documentationUrl": "https://dutymeter.com/llms-full.txt",
+  "companionDatasets": {
+    "tariffRules2026": "https://dutymeter.com/data/2026-tariff-rules.json",
+    "ecbFxSnapshot": "https://dutymeter.com/data/fx-latest.json",
+    "llmsIndex": "https://dutymeter.com/llms.txt"
+  },
+  "license": {
+    "name": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "DutyMeter (https://dutymeter.com/)"
+  },
+  "disclaimer": "2026–2028 Base MFN + Flat Fee + VAT/JCT Estimator — For informational planning only. Does not constitute legal or customs advice, nor does it replace official customs declarations, binding tariff rulings, or country-specific anti-dumping/countervailing/reciprocal tariff assessments.",
+  "fxSnapshotDate": "2026-12-21",
+  "markets": [
+    {
+      "code": "US",
+      "name": "United States",
+      "jurisdiction": "US",
+      "isEuMember": false,
+      "currency": "USD",
+      "standardTaxRate": 0,
+      "reducedFoodTaxRate": 0,
+      "reducedBookTaxRate": 0,
+      "taxLabel": "Federal Import VAT (N/A — State Sales Tax separate)",
+      "customsValuationMethod": "FOB",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "USD",
+        "legacyAmount": 800,
+        "status2026": "SUSPENDED_GLOBALLY_PENDING_STATUTORY_REPEAL",
+        "ruleDates": {
+          "EO_14256_CN_HK": "2025-05-02",
+          "EO_14324_GLOBAL": "2025-08-29",
+          "CBP_IFR_EXTENSION": "2026-06-24",
+          "POSTAL_TRANSITION": "2027-01-20",
+          "STATUTORY_REPEAL": "2027-07-01"
+        },
+        "notes": "Legacy $800 Section 321 terminated for CN/HK on 2025-05-02 (EO 14256), globally suspended 2025-08-29 (EO 14324), extended indefinitely 2026-06-24 (CBP IFR), and permanently repealed 2027-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": null,
+        "currency": "USD",
+        "notes": "No federal import VAT; destination state sales tax depends on nexus/marketplace rules."
+      },
+      "specialFees2026": {
+        "informalAutomatedCourierMpfUsd": 2.77,
+        "informalPostalProcessingFeeUsd": 7.2,
+        "formalEntryThresholdUsd": 2500,
+        "formalMpfRate": 0.003464,
+        "formalMpfMinUsd": 34.58,
+        "formalMpfMaxUsd": 670.86
+      },
+      "iossSupported": false,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 14,
+        "postal": 8.55,
+        "currency": "USD"
+      },
+      "calculatorUrl": "https://dutymeter.com/us-section-321-calculator/"
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "jurisdiction": "JP",
+      "isEuMember": false,
+      "currency": "JPY",
+      "standardTaxRate": 0.1,
+      "reducedFoodTaxRate": 0.08,
+      "reducedBookTaxRate": 0.1,
+      "taxLabel": "Japan Consumption Tax (JCT)",
+      "customsValuationMethod": "CIF (B2C_COMMERCIAL) / 60% Retail (PERSONAL)",
+      "dutyDeMinimis": {
+        "amount": 10000,
+        "currency": "JPY",
+        "status2026": "ACTIVE_WITH_CATEGORY_EXCLUSIONS",
+        "personalRetailMaxExemptJpy": 16666,
+        "excludedHsPrefixes": [
+          "6109",
+          "4202",
+          "6403",
+          "6404"
+        ],
+        "notes": "Customs value <= ¥10,000 is exempt from duty and JCT for non-excluded categories; personal-use imports use 60% of overseas retail price (exempt up to ¥16,666). Knitwear (HS 61), leather bags (HS 4202), and footwear (HS 64) are excluded."
+      },
+      "taxDeMinimis": {
+        "amount": 10000,
+        "currency": "JPY",
+        "notes": "10% standard JCT (8% reduced food) is exempt alongside customs duty when customs value <= ¥10,000 for non-excluded categories."
+      },
+      "specialFees2026": {
+        "personalValuationFactor": 0.6,
+        "taxableBaseTruncationStepJpy": 1000,
+        "dutyAndJctTruncationStepJpy": 100
+      },
+      "iossSupported": false,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 1100,
+        "postal": 200,
+        "currency": "JPY"
+      },
+      "calculatorUrl": "https://dutymeter.com/japan-60-percent-rule-10000-jpy-calculator/"
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "jurisdiction": "GB",
+      "isEuMember": false,
+      "currency": "GBP",
+      "standardTaxRate": 0.2,
+      "reducedFoodTaxRate": 0,
+      "reducedBookTaxRate": 0,
+      "taxLabel": "UK Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 135,
+        "currency": "GBP",
+        "status2026": "ACTIVE_DUTY_ONLY",
+        "notes": "Consignments <= £135 intrinsic value are exempt from UK customs duty; > £135 pay UK Global Tariff MFN duty on CIF."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "GBP",
+        "notes": "20% UK VAT applies from £0 (collected at point of sale for B2C orders <= £135; 0% for qualifying food and printed books)."
+      },
+      "specialFees2026": {
+        "pointOfSaleVatUnder135Gbp": true
+      },
+      "iossSupported": false,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 8,
+        "currency": "GBP"
+      },
+      "calculatorUrl": "https://dutymeter.com/uk-import-duty-vat-135-gbp-calculator/"
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "jurisdiction": "CA",
+      "isEuMember": false,
+      "currency": "CAD",
+      "standardTaxRate": 0.05,
+      "reducedFoodTaxRate": 0,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Canada Federal GST (Provincial PST/HST varies)",
+      "customsValuationMethod": "FOB",
+      "dutyDeMinimis": {
+        "amount": 20,
+        "currency": "CAD",
+        "usmcaExpressCourierAmount": 150,
+        "usmcaEligibleOrigins": [
+          "US",
+          "MX"
+        ],
+        "status2026": "ACTIVE_TIERED_CIRO_CUSMA",
+        "notes": "General CIRO duty remission <= CAD 20; CUSMA/USMCA express courier shipments from US/MX are duty-exempt up to CAD 150."
+      },
+      "taxDeMinimis": {
+        "amount": 20,
+        "currency": "CAD",
+        "usmcaExpressCourierAmount": 40,
+        "notes": "5% federal GST exempt <= CAD 20 generally, or <= CAD 40 for US/MX express courier (provincial PST/HST varies)."
+      },
+      "specialFees2026": {
+        "provincialSalesTaxNote": "Estimate covers 5% federal GST; provincial PST/HST varies by province."
+      },
+      "iossSupported": false,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 15,
+        "postal": 9.95,
+        "currency": "CAD"
+      },
+      "calculatorUrl": "https://dutymeter.com/canada-import-duty-gst-calculator/"
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "jurisdiction": "AU",
+      "isEuMember": false,
+      "currency": "AUD",
+      "standardTaxRate": 0.1,
+      "reducedFoodTaxRate": 0.1,
+      "reducedBookTaxRate": 0.1,
+      "taxLabel": "Australia GST",
+      "customsValuationMethod": "FOB",
+      "dutyDeMinimis": {
+        "amount": 1000,
+        "currency": "AUD",
+        "status2026": "ACTIVE_DUTY_ONLY",
+        "notes": "Consignments <= AUD 1,000 FOB goods value are exempt from Australian customs duty; formal ad valorem duty applies > AUD 1,000."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "AUD",
+        "notes": "10% Australian GST applies under Low Value Imported Goods (LVIG) rules for B2C consignments <= AUD 1,000 and on CIF + duty above AUD 1,000."
+      },
+      "specialFees2026": {
+        "lvigGstUnder1000Aud": true
+      },
+      "iossSupported": false,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 20,
+        "postal": null,
+        "currency": "AUD"
+      },
+      "calculatorUrl": "https://dutymeter.com/australia-import-duty-gst-1000-aud-calculator/"
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.2,
+      "reducedFoodTaxRate": 0.1,
+      "reducedBookTaxRate": 0.1,
+      "taxLabel": "Einfuhrumsatzsteuer (AT VAT)",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (20% standard rate in Austria)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.21,
+      "reducedFoodTaxRate": 0.06,
+      "reducedBookTaxRate": 0.06,
+      "taxLabel": "Import VAT (BE BTW/TVA)",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (21% standard rate in Belgium)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.2,
+      "reducedFoodTaxRate": 0.2,
+      "reducedBookTaxRate": 0.09,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (20% standard rate in Bulgaria)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.25,
+      "reducedFoodTaxRate": 0.13,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (25% standard rate in Croatia)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.19,
+      "reducedFoodTaxRate": 0.05,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (19% standard rate in Cyprus)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.21,
+      "reducedFoodTaxRate": 0.12,
+      "reducedBookTaxRate": 0,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (21% standard rate in Czechia)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.25,
+      "reducedFoodTaxRate": 0.25,
+      "reducedBookTaxRate": 0.25,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (25% standard rate in Denmark)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.24,
+      "reducedFoodTaxRate": 0.24,
+      "reducedBookTaxRate": 0.09,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (24% standard rate in Estonia)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.255,
+      "reducedFoodTaxRate": 0.135,
+      "reducedBookTaxRate": 0.135,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (25.5% standard rate in Finland)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.2,
+      "reducedFoodTaxRate": 0.055,
+      "reducedBookTaxRate": 0.055,
+      "taxLabel": "TVA à l'importation (FR)",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (20% standard rate in France)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.19,
+      "reducedFoodTaxRate": 0.07,
+      "reducedBookTaxRate": 0.07,
+      "taxLabel": "Einfuhrumsatzsteuer (DE)",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (19% standard rate in Germany)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.24,
+      "reducedFoodTaxRate": 0.13,
+      "reducedBookTaxRate": 0.06,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (24% standard rate in Greece)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.27,
+      "reducedFoodTaxRate": 0.18,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (27% standard rate in Hungary)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.23,
+      "reducedFoodTaxRate": 0,
+      "reducedBookTaxRate": 0,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (23% standard rate in Ireland)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.22,
+      "reducedFoodTaxRate": 0.1,
+      "reducedBookTaxRate": 0.04,
+      "taxLabel": "IVA all'importazione (IT)",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (22% standard rate in Italy)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.21,
+      "reducedFoodTaxRate": 0.12,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (21% standard rate in Latvia)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.21,
+      "reducedFoodTaxRate": 0.21,
+      "reducedBookTaxRate": 0.09,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (21% standard rate in Lithuania)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.17,
+      "reducedFoodTaxRate": 0.03,
+      "reducedBookTaxRate": 0.03,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (17% standard rate in Luxembourg)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.18,
+      "reducedFoodTaxRate": 0,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (18% standard rate in Malta)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.21,
+      "reducedFoodTaxRate": 0.09,
+      "reducedBookTaxRate": 0.09,
+      "taxLabel": "Import BTW (NL)",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (21% standard rate in Netherlands)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.23,
+      "reducedFoodTaxRate": 0.05,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (23% standard rate in Poland)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.23,
+      "reducedFoodTaxRate": 0.06,
+      "reducedBookTaxRate": 0.06,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (23% standard rate in Portugal)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.21,
+      "reducedFoodTaxRate": 0.11,
+      "reducedBookTaxRate": 0.11,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (21% standard rate in Romania)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.23,
+      "reducedFoodTaxRate": 0.19,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (23% standard rate in Slovakia)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.22,
+      "reducedFoodTaxRate": 0.095,
+      "reducedBookTaxRate": 0.05,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (22% standard rate in Slovenia)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.21,
+      "reducedFoodTaxRate": 0.1,
+      "reducedBookTaxRate": 0.04,
+      "taxLabel": "IVA de importación (ES)",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (21% standard rate in Spain)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "jurisdiction": "EU",
+      "isEuMember": true,
+      "currency": "EUR",
+      "standardTaxRate": 0.25,
+      "reducedFoodTaxRate": 0.12,
+      "reducedBookTaxRate": 0.06,
+      "taxLabel": "Import VAT",
+      "customsValuationMethod": "CIF",
+      "dutyDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "legacyAmount": 150,
+        "status2026": "ABOLISHED_2026_07_01_INTERIM_3EUR_FLAT_DUTY",
+        "ruleDates": {
+          "FLAT_DUTY_3EUR": "2026-07-01",
+          "UNION_HANDLING_FEE_2EUR": "2026-11-01",
+          "IOSS_CAP_REMOVAL": "2028-07-01"
+        },
+        "notes": "€150 customs duty exemption abolished effective 2026-07-01 and replaced by €3.00 flat duty per distinct HS line for consignments <= €150; full ad valorem duty replaces flat duty on 2028-07-01."
+      },
+      "taxDeMinimis": {
+        "amount": 0,
+        "currency": "EUR",
+        "notes": "Import VAT applies from €0 on CIF + duty + UHF (25% standard rate in Sweden)."
+      },
+      "specialFees2026": {
+        "flatDutyPerDistinctHsLineEur": 3,
+        "flatDutyEffectiveFrom": "2026-07-01",
+        "uhfDirectNonEuParcelEur": 2,
+        "uhfEuWarehouseDispatchedEur": 0.5,
+        "uhfEffectiveFrom": "2026-11-01",
+        "iossCapEur": 150,
+        "iossCapRemovalDate": "2028-07-01"
+      },
+      "iossSupported": true,
+      "defaultDapDisbursementFee": {
+        "expressCourier": 12,
+        "postal": 6,
+        "currency": "EUR"
+      },
+      "calculatorUrl": "https://dutymeter.com/ioss-calculator/"
+    }
+  ]
+}
