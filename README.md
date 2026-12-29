@@ -14,11 +14,14 @@ An open, machine-readable statutory reference dataset tracking **2026–2028 cro
 | `margin-shock-index-50-skus-2027.csv` | CSV | 50 common cross-border e-commerce SKUs (apparel, footwear, electronics, cosmetics, watches) modeling US Section 321 repeal + Section 301 + MPF and EU €3+€2 UHF margin deltas. |
 | `tariff-rules-2026-2028.json` | JSON | Full deterministic tariff matrix (MFN brackets, US MPF FY2027, EU 2026–2028 phase dates, UK £135, Japan 60% personal-import & mandatory knitwear/leather exclusions, Canada CUSMA, Australia AUD 1,000 GST). |
 | `hs-codes-compact-2027.json` | JSON | Compact 6-digit HS reference lookup mapped to destination duty categories. |
-| `datapackage.json` / `CITATION.cff` | JSON / YAML | Frictionless Data & Zenodo/GitHub citation metadata. |
+| `datapackage.json` / `CITATION.cff` | JSON / YAML | Frictionless Data & GitHub/academic citation metadata. |
+| `.zenodo.json` | JSON | Zenodo GitHub integration metadata (`upload_type: dataset`, `cc-by-4.0`, `related_identifiers`) for instant DOI minting on release. |
+| `dataset-metadata.json` | JSON | Kaggle Datasets metadata ready for `kaggle datasets create` or drag-and-drop web upload. |
+| `HF_DATASET_CARD.md` | Markdown + YAML | HuggingFace Hub Dataset Card with YAML frontmatter & explicit CSV `configs` for Dataset Viewer compatibility. |
 
 ## Key 2026–2028 Regulatory Milestones Covered
 
-- **United States (Section 321 / $800 De Minimis):** China/HK termination (May 2, 2025, EO 14256), global suspension (Aug 29, 2025, EO 14324), indefinite CBP IFR extension (Jun 24, 2026), postal transition (Jan 20, 2027), and permanent statutory repeal (Jul 1, 2027), plus FY2027 CBP MPF ($2.77 automated informal / $34.58–$670.86 formal).
+- **United States (Section 321 / $800 De Minimis):** China/HK termination (May 2, 2025, EO 14256), global suspension (Aug 29, 2025, EO 14324), indefinite CBP IFR extension (Jun 24, 2026), postal transition (Jan 20, 2027), and permanent statutory repeal (Jul 1, 2027), plus FY2027 CBP MPF ($2.77 automated informal / $7.61 postal or manual / $34.58–$670.86 formal).
 - **European Union (€150 Exemption Removal):** €3.00 interim flat customs duty per distinct 6-digit HS subheading effective **Jul 1, 2026**, proposed €2.00 Union Handling Fee (€0.50 via EU warehouse), and **Jul 1, 2028** EU Customs Data Hub transition to full TARIC ad valorem duty.
 - **Japan (¥10,000 & 60% Rule):** Personal-use 60% retail valuation (exempt up to ¥16,666) vs commercial 100% CIF, mandatory knitwear (HS 61) and leather/footwear (HS 4202/64) exclusions, and 2-step JCT truncation.
 - **United Kingdom, Canada & Australia:** UK £135 VAT-at-checkout & duty threshold, Canada CAD 40/150 CUSMA courier thresholds, Australia AUD 1,000 duty exemption with 10% GST.

@@ -1,0 +1,192 @@
+{
+  "title": "Global De Minimis & EU-US Tariff Dataset 2026-28",
+  "subtitle": "32-market customs thresholds, EU €3+€2 IOSS, US Sec 321 & 50-SKU margin shock",
+  "id": "folkkey/global-de-minimis-tariff-dataset-2027",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "ecommerce",
+    "international-trade",
+    "tariffs",
+    "customs",
+    "economics",
+    "finance",
+    "business",
+    "supply-chain",
+    "tabular"
+  ],
+  "description": "Open CC-BY-4.0 statutory reference dataset maintained by DutyMeter (https://dutymeter.com/de-minimis-thresholds-2026/) covering 2026–2028 cross-border customs duty, VAT/GST, and de minimis rules across 32 destination markets (US, all 27 EU member states, UK, Japan, Canada, Australia) plus a 50-SKU Margin Shock Index.\n\nKey regulatory milestones modeled:\n- United States: Section 321 $800 de minimis global suspension (EO 14324), indefinite CBP IFR extension, and Jul 1, 2027 statutory repeal + FY2027 MPF ($2.77 automated informal, $7.61 postal/manual, $34.58–$670.86 formal).\n- European Union: Enacted Jul 1, 2026 €3.00 flat customs duty per distinct 6-digit HS subheading (<= €150), proposed €2.00 direct / €0.50 EU warehouse Union Handling Fee, and Jul 1, 2028 EU Customs Data Hub transition.\n- Japan, UK, Canada & Australia: Japan 60% personal-import rule (<= ¥16,666) & HS 61/4202/64 exclusions, UK £135 VAT/duty split, Canada CIRO/CUSMA CAD 20/40/150 tiers, Australia AUD 1,000 + 10% GST.\n\nInteractive calculators: https://dutymeter.com/ | EU IOSS & €3+€2 Comparator: https://dutymeter.com/ioss-calculator/",
+  "resources": [
+    {
+      "path": "de-minimis-32-markets-2027.csv",
+      "description": "Flat 32-market statutory customs table (valuation method, VAT/GST rate, duty/tax de minimis, EU €3/HS + €2/€0.50 UHF fees, default carrier DAP disbursement fees).",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "description": "ISO 3166-1 alpha-2 destination country code",
+            "type": "string"
+          },
+          {
+            "name": "country_name",
+            "description": "Destination country name",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction",
+            "description": "Customs jurisdiction (US, EU, GB, JP, CA, AU)",
+            "type": "string"
+          },
+          {
+            "name": "is_eu_member",
+            "description": "Boolean indicator for EU-27 member state",
+            "type": "boolean"
+          },
+          {
+            "name": "currency",
+            "description": "ISO 4217 destination currency code",
+            "type": "string"
+          },
+          {
+            "name": "customs_valuation_method",
+            "description": "Statutory valuation basis (FOB, CIF, or 60% personal retail)",
+            "type": "string"
+          },
+          {
+            "name": "standard_vat_gst_rate_pct",
+            "description": "Standard import VAT, GST, or JCT percentage rate",
+            "type": "number"
+          },
+          {
+            "name": "duty_de_minimis_amount",
+            "description": "Customs duty exemption threshold in local currency (0 if abolished/suspended)",
+            "type": "number"
+          },
+          {
+            "name": "duty_de_minimis_currency",
+            "description": "Currency of duty de minimis threshold",
+            "type": "string"
+          },
+          {
+            "name": "duty_de_minimis_status",
+            "description": "Machine-readable 2026–2027 statutory status code",
+            "type": "string"
+          },
+          {
+            "name": "tax_de_minimis_amount",
+            "description": "Import VAT/GST exemption threshold in local currency",
+            "type": "number"
+          },
+          {
+            "name": "ioss_supported",
+            "description": "Whether EU Import One-Stop Shop (IOSS) applies",
+            "type": "boolean"
+          },
+          {
+            "name": "eu_flat_duty_per_hs_line_eur",
+            "description": "EU Jul 2026 interim flat duty in EUR per distinct HS6 subheading",
+            "type": "number"
+          },
+          {
+            "name": "eu_uhf_direct_eur",
+            "description": "Proposed EU Union Handling Fee in EUR for direct non-EU parcels",
+            "type": "number"
+          },
+          {
+            "name": "eu_uhf_warehouse_eur",
+            "description": "Proposed EU Union Handling Fee in EUR for EU-warehouse dispatched parcels",
+            "type": "number"
+          },
+          {
+            "name": "default_dap_courier_fee",
+            "description": "Typical express courier DAP brokerage/disbursement fee in local currency",
+            "type": "number"
+          },
+          {
+            "name": "default_dap_postal_fee",
+            "description": "Typical postal operator DAP handling fee in local currency",
+            "type": "number"
+          },
+          {
+            "name": "calculator_url",
+            "description": "Interactive DutyMeter calculator URL for this jurisdiction",
+            "type": "string"
+          },
+          {
+            "name": "statutory_notes",
+            "description": "Summary of 2026–2028 regulatory notes and effective dates",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "margin-shock-index-50-skus-2027.csv",
+      "description": "50 common cross-border e-commerce SKUs ranked by US post-Section 321 (MFN + Sec 301 + FY2027 MPF) and EU €3+€2 UHF landed-cost margin shock.",
+      "schema": {
+        "fields": [
+          {
+            "name": "Rank",
+            "description": "Benchmark SKU rank (1 to 50)",
+            "type": "integer"
+          },
+          {
+            "name": "Category",
+            "description": "E-commerce product category label",
+            "type": "string"
+          },
+          {
+            "name": "HS6",
+            "description": "6-digit Harmonized System subheading",
+            "type": "string"
+          },
+          {
+            "name": "Sample_FOB_USD",
+            "description": "Representative FOB unit customs value in USD",
+            "type": "number"
+          },
+          {
+            "name": "US_MFN_Pct",
+            "description": "Baseline US MFN ad valorem duty percentage",
+            "type": "number"
+          },
+          {
+            "name": "US_Sec301_Pct",
+            "description": "Additional US Section 301 China tariff percentage",
+            "type": "number"
+          },
+          {
+            "name": "US_Shock_Delta_USD",
+            "description": "Estimated US landed-cost delta in USD post-Section 321 repeal",
+            "type": "number"
+          },
+          {
+            "name": "EU_Shock_Delta_EUR",
+            "description": "Estimated EU landed-cost delta in EUR under €3/HS + €2 UHF + VAT",
+            "type": "number"
+          },
+          {
+            "name": "Risk_Tier",
+            "description": "Margin shock risk tier (Moderate, High, Extreme)",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "path": "de-minimis-32-markets-2027.json",
+      "description": "Complete nested JSON statutory threshold and rule-date metadata for all 32 markets."
+    },
+    {
+      "path": "tariff-rules-2026-2028.json",
+      "description": "Full deterministic tariff matrix covering MFN brackets, US FY2027 MPF, EU 2026–2028 phase dates, UK, Japan, Canada, and Australia."
+    },
+    {
+      "path": "hs-codes-compact-2027.json",
+      "description": "Compact 6-digit HS subheading lookup mapped to destination customs duty categories."
+    }
+  ]
+}
