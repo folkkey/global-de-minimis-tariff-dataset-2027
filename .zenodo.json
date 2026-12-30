@@ -1,9 +1,9 @@
 {
   "title": "Global De Minimis, US Section 321 Repeal & EU €3+€2 Tariff Reference Dataset (2026–2028)",
-  "description": "Open CC-BY-4.0 machine-readable statutory reference dataset tracking 2026–2028 cross-border customs duty, VAT/GST, and de minimis rules across 32 destination markets (United States, all 27 EU member states, United Kingdom, Japan, Canada, and Australia), plus a 50-SKU cross-border e-commerce Margin Shock Index. Covers US Section 321 suspension & July 1, 2027 permanent statutory repeal with FY2027 CBP MPF ($2.77/$7.61/$34.58–$670.86), enacted July 1, 2026 EU €3.00 flat customs duty per distinct 6-digit HS subheading, proposed €2.00 direct / €0.50 EU warehouse Union Handling Fee, July 1, 2028 EU Customs Data Hub transition, Japan 60% personal-import rule & knitwear/leather exclusions, UK £135, Canada CUSMA, and Australia AUD 1,000 GST rules.",
+  "description": "Open CC-BY-4.0 machine-readable statutory reference dataset tracking 2026–2028 cross-border customs duty, VAT/GST, and de minimis rules across 32 destination markets (United States, all 27 EU member states, United Kingdom, Japan, Canada, and Australia), plus a 50-SKU cross-border e-commerce Margin Shock Index. Covers US Section 321 suspension, Jan 20, 2027 postal duty mandate & July 1, 2027 permanent statutory repeal with FY2027 CBP MPF ($2.77/$7.61/$34.58–$670.86), enacted July 1, 2026 EU €3.00 flat customs duty per distinct 6-digit HS subheading, enacted Nov 1, 2026 €2.00 Union Handling Fee (Reg. (EU) 2026/2108 & 2026/2152; €0.50 EU warehouse benchmark), July 1, 2028 EU Customs Data Hub transition, Japan 60% personal-import rule & knitwear/leather exclusions, UK £135, Canada CUSMA, and Australia AUD 1,000 GST rules.",
   "upload_type": "dataset",
-  "publication_date": "2026-12-29",
-  "version": "2027.1.0",
+  "publication_date": "2026-12-30",
+  "version": "2027.1.2",
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",

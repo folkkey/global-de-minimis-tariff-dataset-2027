@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset in research, journalism, or e-commerce models, please cite it using these metadata."
 type: dataset
 title: "Global De Minimis, US Section 321 Repeal & EU €3+€2 Tariff Reference Dataset (2026–2028)"
-version: "2027.1.0"
-date-released: "2026-12-29"
+version: "2027.1.2"
+date-released: "2026-12-30"
 license: CC-BY-4.0
 url: "https://dutymeter.com/de-minimis-thresholds-2026/"
 repository-code: "https://github.com/folkkey/global-de-minimis-tariff-dataset-2027"

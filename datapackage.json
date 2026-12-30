@@ -1,10 +1,10 @@
 {
   "name": "dutymeter-global-de-minimis-tariff-2026-2028",
   "title": "Global De Minimis, US Section 321 Repeal & EU €3+€2 Tariff Dataset (2026–2028)",
-  "version": "2027.1.0",
+  "version": "2027.1.2",
   "license": "CC-BY-4.0",
   "homepage": "https://dutymeter.com/de-minimis-thresholds-2026/",
-  "description": "Open CC-BY-4.0 statutory reference dataset covering 32 cross-border e-commerce markets (US, 27 EU member states, UK, Japan, Canada, Australia), including US Section 321 global suspension & July 1, 2027 repeal, EU July 1, 2026 €3/HS-line interim duty & €2 Union Handling Fee, Japan 60% personal-import rule, and 50-SKU cross-border margin shock benchmarks.",
+  "description": "Open CC-BY-4.0 statutory reference dataset covering 32 cross-border e-commerce markets (US, 27 EU member states, UK, Japan, Canada, Australia), including US Section 321 global suspension, Jan 20, 2027 US postal duty mandate & July 1, 2027 repeal, enacted EU €3/HS-line interim duty (Jul 1, 2026) & €2.00 Union Handling Fee (Reg. (EU) 2026/2108 & 2026/2152, effective Nov 1, 2026), Japan 60% personal-import rule, and 50-SKU cross-border margin shock benchmarks.",
   "keywords": [
     "de minimis",
     "customs duty",

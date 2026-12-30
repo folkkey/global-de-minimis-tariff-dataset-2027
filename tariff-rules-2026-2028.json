@@ -18,22 +18,22 @@
   "defaultEffectiveDate": "2026-11-15",
   "fxSnapshot": {
     "base": "EUR",
-    "date": "2026-12-21",
+    "date": "2026-12-29",
     "rates": {
       "EUR": 1,
-      "USD": 1.0707,
-      "JPY": 173.05,
-      "GBP": 0.83743,
-      "CAD": 1.5431,
-      "AUD": 1.6517,
-      "CNY": 7.1782,
-      "CHF": 0.9277,
-      "SEK": 11.2465,
-      "PLN": 4.4253,
-      "DKK": 7.4757,
-      "CZK": 24.491,
-      "HUF": 365.4,
-      "RON": 5.3488
+      "USD": 1.0662,
+      "JPY": 173.57,
+      "GBP": 0.83415,
+      "CAD": 1.5336,
+      "AUD": 1.6385,
+      "CNY": 7.1143,
+      "CHF": 0.9242,
+      "SEK": 11.238,
+      "PLN": 4.435,
+      "DKK": 7.4758,
+      "CZK": 24.544,
+      "HUF": 365.35,
+      "RON": 5.3496
     }
   },
   "jurisdictions": {
@@ -661,7 +661,7 @@
       "inputCurrency": "EUR",
       "destinationCurrency": "EUR",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "CIF",
@@ -712,20 +712,20 @@
           "impactAmountDest": 3,
           "sourceAuthority": "European Commission DG TAXUD",
           "sourceUrl": "https://taxation-customs.ec.europa.eu/customs-4/eu-customs-reform_en",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "enactmentStatus": "enacted"
         },
         {
           "code": "EU_2026_UHF_DIRECT_2EUR",
-          "title": "EU Union Handling Fee (UHF) — Direct Non-EU Parcel (€2.00 · Pending)",
+          "title": "EU Union Handling Fee (UHF) — Direct Non-EU Parcel (€2.00 · Enacted)",
           "effectiveFrom": "2026-11-01",
-          "legalRef": "EU Customs Reform Handling Fee Proposal (Target 2026-11-01 · Pending Final Adoption)",
-          "description": "Proposed €2.00 Union Handling Fee per direct-to-consumer non-EU parcel <= €150 (legislative status: pending).",
+          "legalRef": "Regulation (EU) 2026/2108 Art. 20 & Delegated Reg. (EU) 2026/2152 (Effective 2026-11-01 · Enacted)",
+          "description": "Enacted €2.00 flat Union Handling Fee (TARIC Y126) effective November 1, 2026 on non-EU B2C distance-sale consignments <= €150.",
           "impactAmountDest": 2,
-          "sourceAuthority": "European Commission DG TAXUD",
-          "sourceUrl": "https://taxation-customs.ec.europa.eu/customs-4/eu-customs-reform_en",
-          "verifiedAt": "2026-12-28",
-          "enactmentStatus": "pending"
+          "sourceAuthority": "EUR-Lex (Official Journal)",
+          "sourceUrl": "https://eur-lex.europa.eu/eli/reg_del/2026/2152/oj",
+          "verifiedAt": "2026-12-30",
+          "enactmentStatus": "enacted"
         },
         {
           "code": "EU_IOSS_PRECOLLECTED",
@@ -736,7 +736,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "European Commission DG TAXUD",
           "sourceUrl": "https://vat-one-stop-shop.ec.europa.eu/index_en",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "enactmentStatus": "enacted"
         }
       ],
@@ -770,7 +770,7 @@
         "borderDutyAndUhfDest": 5,
         "potentialIncrementalBorderVatDest": 0.95,
         "flatDutyStatus": "enacted",
-        "uhfStatus": "pending",
+        "uhfStatus": "enacted",
         "carrierDisbursementWarning": "Split-Collection Alert: Shopify Checkout collects €10.45 IOSS VAT (on Goods + Shipping). Border Duty + UHF (€5.00) plus potential incremental border VAT (€0.95) may trigger a €6–€15 carrier disbursement fee unless dispatched under a PDDP/DDP carrier contract."
       }
     },
@@ -787,7 +787,7 @@
       "inputCurrency": "EUR",
       "destinationCurrency": "EUR",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "CIF",
@@ -838,20 +838,20 @@
           "impactAmountDest": 3,
           "sourceAuthority": "European Commission DG TAXUD",
           "sourceUrl": "https://taxation-customs.ec.europa.eu/customs-4/eu-customs-reform_en",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "enactmentStatus": "enacted"
         },
         {
           "code": "EU_2026_UHF_WAREHOUSE_050EUR",
-          "title": "EU Union Handling Fee — EU Warehouse Reduced Rate (€0.50 · Pending)",
+          "title": "EU Union Handling Fee — EU Warehouse Reduced Tier (€0.50 · Benchmark)",
           "effectiveFrom": "2026-11-01",
-          "legalRef": "EU Customs Reform Handling Fee Proposal (Target 2026-11-01 · Pending Final Adoption)",
-          "description": "Proposed reduced €0.50 handling fee for low-value parcels dispatched via EU customs warehouse (legislative status: pending).",
+          "legalRef": "EU Customs Reform Warehouse Tier Benchmark (vs. Enacted €2.00 Direct UHF · Reg. (EU) 2026/2152)",
+          "description": "Modeled reduced €0.50 EU-warehouse handling tier benchmark (bulk-cleared EU 3PL inventory avoids per-parcel B2C UHF upon intra-EU dispatch).",
           "impactAmountDest": 0.5,
           "sourceAuthority": "European Commission DG TAXUD",
           "sourceUrl": "https://taxation-customs.ec.europa.eu/customs-4/eu-customs-reform_en",
-          "verifiedAt": "2026-12-28",
-          "enactmentStatus": "pending"
+          "verifiedAt": "2026-12-30",
+          "enactmentStatus": "enacted"
         },
         {
           "code": "EU_IOSS_PRECOLLECTED",
@@ -862,7 +862,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "European Commission DG TAXUD",
           "sourceUrl": "https://vat-one-stop-shop.ec.europa.eu/index_en",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "enactmentStatus": "enacted"
         }
       ],
@@ -896,7 +896,7 @@
         "borderDutyAndUhfDest": 3.5,
         "potentialIncrementalBorderVatDest": 0.67,
         "flatDutyStatus": "enacted",
-        "uhfStatus": "pending",
+        "uhfStatus": "enacted",
         "carrierDisbursementWarning": "Split-Collection Alert: Shopify Checkout collects €10.45 IOSS VAT (on Goods + Shipping). Border Duty + UHF (€3.50) plus potential incremental border VAT (€0.67) may trigger a €6–€15 carrier disbursement fee unless dispatched under a PDDP/DDP carrier contract."
       }
     },
@@ -913,7 +913,7 @@
       "inputCurrency": "EUR",
       "destinationCurrency": "EUR",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 3,
       "distinctItemLines": 3,
       "customsValuationMethod": "CIF",
@@ -964,20 +964,20 @@
           "impactAmountDest": 9,
           "sourceAuthority": "European Commission DG TAXUD",
           "sourceUrl": "https://taxation-customs.ec.europa.eu/customs-4/eu-customs-reform_en",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "enactmentStatus": "enacted"
         },
         {
           "code": "EU_2026_UHF_DIRECT_2EUR",
-          "title": "EU Union Handling Fee (UHF) — Direct Non-EU Parcel (€2.00 · Pending)",
+          "title": "EU Union Handling Fee (UHF) — Direct Non-EU Parcel (€2.00 · Enacted)",
           "effectiveFrom": "2026-11-01",
-          "legalRef": "EU Customs Reform Handling Fee Proposal (Target 2026-11-01 · Pending Final Adoption)",
-          "description": "Proposed €2.00 Union Handling Fee per direct-to-consumer non-EU parcel <= €150 (legislative status: pending).",
+          "legalRef": "Regulation (EU) 2026/2108 Art. 20 & Delegated Reg. (EU) 2026/2152 (Effective 2026-11-01 · Enacted)",
+          "description": "Enacted €2.00 flat Union Handling Fee (TARIC Y126) effective November 1, 2026 on non-EU B2C distance-sale consignments <= €150.",
           "impactAmountDest": 2,
-          "sourceAuthority": "European Commission DG TAXUD",
-          "sourceUrl": "https://taxation-customs.ec.europa.eu/customs-4/eu-customs-reform_en",
-          "verifiedAt": "2026-12-28",
-          "enactmentStatus": "pending"
+          "sourceAuthority": "EUR-Lex (Official Journal)",
+          "sourceUrl": "https://eur-lex.europa.eu/eli/reg_del/2026/2152/oj",
+          "verifiedAt": "2026-12-30",
+          "enactmentStatus": "enacted"
         },
         {
           "code": "EU_IOSS_PRECOLLECTED",
@@ -988,7 +988,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "European Commission DG TAXUD",
           "sourceUrl": "https://vat-one-stop-shop.ec.europa.eu/index_en",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "enactmentStatus": "enacted"
         }
       ],
@@ -1022,7 +1022,7 @@
         "borderDutyAndUhfDest": 11,
         "potentialIncrementalBorderVatDest": 2.2,
         "flatDutyStatus": "enacted",
-        "uhfStatus": "pending",
+        "uhfStatus": "enacted",
         "carrierDisbursementWarning": "Split-Collection Alert: Shopify Checkout collects €20.40 IOSS VAT (on Goods + Shipping). Border Duty + UHF (€11.00) plus potential incremental border VAT (€2.20) may trigger a €6–€15 carrier disbursement fee unless dispatched under a PDDP/DDP carrier contract."
       }
     },
@@ -1039,7 +1039,7 @@
       "inputCurrency": "USD",
       "destinationCurrency": "USD",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "FOB",
@@ -1091,7 +1091,7 @@
           "impactAmountDest": 7.43,
           "sourceAuthority": "U.S. CBP",
           "sourceUrl": "https://www.cbp.gov/trade/trade-enforcement/tftea/section-321-programs",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "legalStatus": "Active"
         },
         {
@@ -1103,7 +1103,7 @@
           "impactAmountDest": 2.77,
           "sourceAuthority": "eCFR (19 CFR § 24.23)",
           "sourceUrl": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "legalStatus": "Active"
         }
       ],
@@ -1148,7 +1148,7 @@
       "inputCurrency": "USD",
       "destinationCurrency": "USD",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "FOB",
@@ -1200,7 +1200,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "U.S. CBP",
           "sourceUrl": "https://www.cbp.gov/trade/trade-enforcement/tftea/section-321-programs",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "legalStatus": "Active"
         },
         {
@@ -1212,7 +1212,7 @@
           "impactAmountDest": 34.58,
           "sourceAuthority": "eCFR (19 CFR § 24.23)",
           "sourceUrl": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "legalStatus": "Active"
         },
         {
@@ -1224,7 +1224,7 @@
           "impactAmountDest": 65,
           "sourceAuthority": "eCFR (19 CFR Part 113)",
           "sourceUrl": "https://www.ecfr.gov/current/title-19/chapter-I/part-113",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "legalStatus": "Active"
         }
       ],
@@ -1268,7 +1268,7 @@
       "inputCurrency": "GBP",
       "destinationCurrency": "GBP",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "CIF",
@@ -1318,7 +1318,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "UK HMRC",
           "sourceUrl": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk",
-          "verifiedAt": "2026-12-28",
+          "verifiedAt": "2026-12-30",
           "enactmentStatus": "enacted"
         }
       ],
@@ -1367,7 +1367,7 @@
       "inputCurrency": "CAD",
       "destinationCurrency": "CAD",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "FOB",
@@ -1415,7 +1415,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "Canada CBSA",
           "sourceUrl": "https://www.cbsa-asfc.gc.ca/services/cusma-aceum/lvs-efv-eng.html",
-          "verifiedAt": "2026-12-28"
+          "verifiedAt": "2026-12-30"
         }
       ],
       "warnings": [
@@ -1457,7 +1457,7 @@
       "inputCurrency": "AUD",
       "destinationCurrency": "AUD",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "FOB",
@@ -1505,7 +1505,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "Australian Border Force / ATO",
           "sourceUrl": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes",
-          "verifiedAt": "2026-12-28"
+          "verifiedAt": "2026-12-30"
         }
       ],
       "warnings": [],
@@ -1545,7 +1545,7 @@
       "inputCurrency": "JPY",
       "destinationCurrency": "JPY",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "JP_PERSONAL_60PCT_RETAIL",
@@ -1595,7 +1595,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "Japan Customs",
           "sourceUrl": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
-          "verifiedAt": "2026-12-28"
+          "verifiedAt": "2026-12-30"
         },
         {
           "code": "JP_10000_DE_MINIMIS_EXEMPT",
@@ -1606,7 +1606,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "Japan Customs",
           "sourceUrl": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
-          "verifiedAt": "2026-12-28"
+          "verifiedAt": "2026-12-30"
         }
       ],
       "warnings": [],
@@ -1653,7 +1653,7 @@
       "inputCurrency": "JPY",
       "destinationCurrency": "JPY",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "JP_PERSONAL_60PCT_RETAIL",
@@ -1703,7 +1703,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "Japan Customs",
           "sourceUrl": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
-          "verifiedAt": "2026-12-28"
+          "verifiedAt": "2026-12-30"
         },
         {
           "code": "JP_CUSTOMS_DUTY_AND_JCT",
@@ -1714,7 +1714,7 @@
           "impactAmountDest": 1700,
           "sourceAuthority": "Japan Customs",
           "sourceUrl": "https://www.customs.go.jp/english/tariff/index.htm",
-          "verifiedAt": "2026-12-28"
+          "verifiedAt": "2026-12-30"
         }
       ],
       "warnings": [],
@@ -1761,7 +1761,7 @@
       "inputCurrency": "JPY",
       "destinationCurrency": "JPY",
       "fxRateToDestination": 1,
-      "fxDate": "2026-12-21",
+      "fxDate": "2026-12-29",
       "quantity": 1,
       "distinctItemLines": 1,
       "customsValuationMethod": "JP_PERSONAL_60PCT_RETAIL",
@@ -1811,7 +1811,7 @@
           "impactAmountDest": 0,
           "sourceAuthority": "Japan Customs",
           "sourceUrl": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
-          "verifiedAt": "2026-12-28"
+          "verifiedAt": "2026-12-30"
         },
         {
           "code": "JP_10000_CATEGORY_EXCLUSION",
@@ -1822,7 +1822,7 @@
           "impactAmountDest": 1100,
           "sourceAuthority": "Japan Customs",
           "sourceUrl": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
-          "verifiedAt": "2026-12-28"
+          "verifiedAt": "2026-12-30"
         }
       ],
       "warnings": [

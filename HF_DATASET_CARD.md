@@ -68,7 +68,7 @@ shock = load_dataset("folkkey/global-de-minimis-tariff-2026-2028", "margin_shock
 ## Key 2026–2028 Regulatory Milestones Covered
 
 - **United States (Section 321 / $800 De Minimis):** China/HK termination (May 2, 2025, EO 14256), global suspension (Aug 29, 2025, EO 14324), indefinite CBP IFR extension (Jun 24, 2026), postal transition (Jan 20, 2027), and permanent statutory repeal (Jul 1, 2027), plus FY2027 CBP MPF ($2.77 automated informal / $7.61 postal or manual / $34.58–$670.86 formal).
-- **European Union (€150 Exemption Removal):** Enacted €3.00 interim flat customs duty per distinct 6-digit HS subheading effective **Jul 1, 2026**, proposed €2.00 direct / €0.50 EU-warehouse Union Handling Fee, and **Jul 1, 2028** EU Customs Data Hub transition to full TARIC ad valorem duty.
+- **European Union (€150 Exemption Removal):** Enacted €3.00 interim flat customs duty per distinct 6-digit HS subheading effective **Jul 1, 2026**, enacted €2.00 Union Handling Fee effective **Nov 1, 2026** ([Reg. (EU) 2026/2108](https://eur-lex.europa.eu/eli/reg/2026/2108/oj) Art. 20 & [Delegated Reg. (EU) 2026/2152](https://eur-lex.europa.eu/eli/reg_del/2026/2152/oj), TARIC Y126; €0.50 EU-warehouse benchmark), and **Jul 1, 2028** EU Customs Data Hub transition to full TARIC ad valorem duty.
 - **Japan (¥10,000 & 60% Rule):** Personal-use 60% retail valuation (exempt up to ¥16,666) vs commercial 100% CIF, mandatory knitwear (HS 61) and leather/footwear (HS 4202/64) exclusions, and 2-step JCT truncation.
 - **United Kingdom, Canada & Australia:** UK £135 VAT-at-checkout & duty split, Canada CIRO/CUSMA CAD 20/40/150 tiers, Australia AUD 1,000 duty exemption with 10% GST.
 
@@ -86,7 +86,7 @@ shock = load_dataset("folkkey/global-de-minimis-tariff-2026-2028", "margin_shock
   author       = {Nguyen, Duong and {DutyMeter}},
   title        = {Global De Minimis, US Section 321 Repeal & EU €3+€2 Tariff Reference Dataset (2026–2028)},
   year         = {2026},
-  version      = {2027.1.0},
+  version      = {2027.1.2},
   publisher    = {DutyMeter},
   url          = {https://dutymeter.com/de-minimis-thresholds-2026/}
 }

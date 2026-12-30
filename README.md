@@ -22,13 +22,14 @@ An open, machine-readable statutory reference dataset tracking **2026–2028 cro
 ## Key 2026–2028 Regulatory Milestones Covered
 
 - **United States (Section 321 / $800 De Minimis):** China/HK termination (May 2, 2025, EO 14256), global suspension (Aug 29, 2025, EO 14324), indefinite CBP IFR extension (Jun 24, 2026), postal transition (Jan 20, 2027), and permanent statutory repeal (Jul 1, 2027), plus FY2027 CBP MPF ($2.77 automated informal / $7.61 postal or manual / $34.58–$670.86 formal).
-- **European Union (€150 Exemption Removal):** €3.00 interim flat customs duty per distinct 6-digit HS subheading effective **Jul 1, 2026**, proposed €2.00 Union Handling Fee (€0.50 via EU warehouse), and **Jul 1, 2028** EU Customs Data Hub transition to full TARIC ad valorem duty.
+- **European Union (€150 Exemption Removal):** Enacted €3.00 interim flat customs duty per distinct 6-digit HS subheading effective **Jul 1, 2026**, enacted €2.00 Union Handling Fee effective **Nov 1, 2026** ([Reg. (EU) 2026/2108](https://eur-lex.europa.eu/eli/reg/2026/2108/oj) Art. 20 & [Delegated Reg. (EU) 2026/2152](https://eur-lex.europa.eu/eli/reg_del/2026/2152/oj), TARIC Y126; €0.50 EU-warehouse benchmark), and **Jul 1, 2028** EU Customs Data Hub transition to full TARIC ad valorem duty.
 - **Japan (¥10,000 & 60% Rule):** Personal-use 60% retail valuation (exempt up to ¥16,666) vs commercial 100% CIF, mandatory knitwear (HS 61) and leather/footwear (HS 4202/64) exclusions, and 2-step JCT truncation.
 - **United Kingdom, Canada & Australia:** UK £135 VAT-at-checkout & duty threshold, Canada CAD 40/150 CUSMA courier thresholds, Australia AUD 1,000 duty exemption with 10% GST.
 
 ## Interactive Calculators & Live Endpoints
 
 - Interactive Landed Cost Workbench: https://dutymeter.com/
+- Remote MCP Server (Streamable HTTP, $0 Auth): https://mcp.dutymeter.com/mcp
 - EU €3 Flat Duty + €2 UHF & IOSS Comparator: https://dutymeter.com/ioss-calculator/
 - US Section 321 Repeal & MPF Calculator: https://dutymeter.com/us-section-321-calculator/
 - 32-Market De Minimis Explorer: https://dutymeter.com/de-minimis-thresholds-2026/

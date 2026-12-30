@@ -18,7 +18,7 @@
     "supply-chain",
     "tabular"
   ],
-  "description": "Open CC-BY-4.0 statutory reference dataset maintained by DutyMeter (https://dutymeter.com/de-minimis-thresholds-2026/) covering 2026–2028 cross-border customs duty, VAT/GST, and de minimis rules across 32 destination markets (US, all 27 EU member states, UK, Japan, Canada, Australia) plus a 50-SKU Margin Shock Index.\n\nKey regulatory milestones modeled:\n- United States: Section 321 $800 de minimis global suspension (EO 14324), indefinite CBP IFR extension, and Jul 1, 2027 statutory repeal + FY2027 MPF ($2.77 automated informal, $7.61 postal/manual, $34.58–$670.86 formal).\n- European Union: Enacted Jul 1, 2026 €3.00 flat customs duty per distinct 6-digit HS subheading (<= €150), proposed €2.00 direct / €0.50 EU warehouse Union Handling Fee, and Jul 1, 2028 EU Customs Data Hub transition.\n- Japan, UK, Canada & Australia: Japan 60% personal-import rule (<= ¥16,666) & HS 61/4202/64 exclusions, UK £135 VAT/duty split, Canada CIRO/CUSMA CAD 20/40/150 tiers, Australia AUD 1,000 + 10% GST.\n\nInteractive calculators: https://dutymeter.com/ | EU IOSS & €3+€2 Comparator: https://dutymeter.com/ioss-calculator/",
+  "description": "Open CC-BY-4.0 statutory reference dataset maintained by DutyMeter (https://dutymeter.com/de-minimis-thresholds-2026/) covering 2026–2028 cross-border customs duty, VAT/GST, and de minimis rules across 32 destination markets (US, all 27 EU member states, UK, Japan, Canada, Australia) plus a 50-SKU Margin Shock Index.\n\nKey regulatory milestones modeled:\n- United States: Section 321 $800 de minimis global suspension (EO 14324), indefinite CBP IFR extension, Jan 20, 2027 postal duty mandate, and Jul 1, 2027 statutory repeal + FY2027 MPF ($2.77 automated informal, $7.61 postal/manual, $34.58–$670.86 formal).\n- European Union: Enacted Jul 1, 2026 €3.00 flat customs duty per distinct 6-digit HS subheading (<= €150), enacted Nov 1, 2026 €2.00 Union Handling Fee (Reg. (EU) 2026/2108 & 2026/2152; €0.50 EU warehouse benchmark), and Jul 1, 2028 EU Customs Data Hub transition.\n- Japan, UK, Canada & Australia: Japan 60% personal-import rule (<= ¥16,666) & HS 61/4202/64 exclusions, UK £135 VAT/duty split, Canada CIRO/CUSMA CAD 20/40/150 tiers, Australia AUD 1,000 + 10% GST.\n\nInteractive calculators: https://dutymeter.com/ | Remote MCP: https://mcp.dutymeter.com/mcp",
   "resources": [
     {
       "path": "de-minimis-32-markets-2027.csv",
@@ -92,12 +92,12 @@
           },
           {
             "name": "eu_uhf_direct_eur",
-            "description": "Proposed EU Union Handling Fee in EUR for direct non-EU parcels",
+            "description": "Enacted EU Union Handling Fee in EUR (Reg. (EU) 2026/2108 & 2026/2152, effective Nov 1, 2026) for direct non-EU parcels",
             "type": "number"
           },
           {
             "name": "eu_uhf_warehouse_eur",
-            "description": "Proposed EU Union Handling Fee in EUR for EU-warehouse dispatched parcels",
+            "description": "Modeled EU warehouse reduced-tier UHF benchmark in EUR (vs €0 per-parcel B2C UHF on bulk-cleared EU 3PL stock)",
             "type": "number"
           },
           {
